@@ -1,7 +1,9 @@
 # Project Title
-One-line summary.
+Pokémon Popularity vs. Performance Analysis
 
 ## Business Problem
+Identify the Pokémon that can be buffed and the Pokémon that can be featured in the next promotion using data driven insights, comparing fan popularity against competitive viability.
+
 ## Key Findings
 ## Recommendations
 ## Dashboard

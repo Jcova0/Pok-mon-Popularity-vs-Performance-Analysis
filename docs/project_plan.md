@@ -105,7 +105,7 @@ Ranked by priority:
 **Epic 1: Setup and Scoping** (Week 1)
 - [x] Write project brief and finalize questions
 - [x] Create repo and folder structure
-- [ ] Start data dictionary
+- [x] Start data dictionary
 
 **Epic 2: Data Collection** (Week 2)
 - [ ] Ingest PokeAPI
