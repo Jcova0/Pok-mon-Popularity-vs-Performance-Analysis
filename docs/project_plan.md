@@ -1,7 +1,4 @@
 # Project Brief: Pokémon Popularity vs. Performance Analysis
-
-> Template: replace the bracketed placeholders and fill in your own answers.
-
 ---
 
 ## 1. Project Overview
@@ -108,10 +105,10 @@ Ranked by priority:
 - [x] Start data dictionary
 
 **Epic 2: Data Collection** (Week 2)
-- [ ] Ingest PokeAPI
+- [x] Ingest Kaggle
 - [ ] Ingest Smogon usage
-- [ ] Ingest Google Trends
-- [ ] Ingest fan poll data
+- [x] Ingest Google Trends
+- [x] Ingest fan poll data
 
 **Epic 3: Cleaning and Modeling** (Week 3)
 - [ ] Build name-mapping table
