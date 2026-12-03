@@ -1,0 +1,1026 @@
+avg,display_name,generation,id,is_legendary,is_mythical,name,sprite_url,types
+75.15,Pikachu,generation-i,25,False,False,pikachu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png,['electric']
+29.82,Eevee,generation-i,133,False,False,eevee,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png,['normal']
+22.44,Charizard,generation-i,6,False,False,charizard,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png,"['fire', 'flying']"
+18.09,Mew,generation-i,151,False,True,mew,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png,['psychic']
+15.34,Mewtwo,generation-i,150,True,False,mewtwo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png,['psychic']
+11.13,Ditto,generation-i,132,False,False,ditto,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png,['normal']
+10.2,Snorlax,generation-i,143,False,False,snorlax,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png,['normal']
+8.71,Lucario,generation-iv,448,False,False,lucario,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png,"['fighting', 'steel']"
+8.7,Charmander,generation-i,4,False,False,charmander,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png,['fire']
+7.84,Arceus,generation-iv,493,False,True,arceus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/493.png,['normal']
+7.13,Squirtle,generation-i,7,False,False,squirtle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png,['water']
+7.0,Lugia,generation-ii,249,True,False,lugia,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png,"['psychic', 'flying']"
+6.52,Gengar,generation-i,94,False,False,gengar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png,"['ghost', 'poison']"
+6.39,Alakazam,generation-i,65,False,False,alakazam,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png,['psychic']
+6.34,Gyarados,generation-i,130,False,False,gyarados,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png,"['water', 'flying']"
+6.33,Bulbasaur,generation-i,1,False,False,bulbasaur,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png,"['grass', 'poison']"
+6.1,Gardevoir,generation-iii,282,False,False,gardevoir,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/282.png,"['psychic', 'fairy']"
+6.08,Umbreon,generation-ii,197,False,False,umbreon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png,['dark']
+5.87,Magikarp,generation-i,129,False,False,magikarp,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png,['water']
+5.72,Rayquaza,generation-iii,384,True,False,rayquaza,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png,"['dragon', 'flying']"
+5.27,Dragonite,generation-i,149,False,False,dragonite,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png,"['dragon', 'flying']"
+5.06,Greninja,generation-vi,658,False,False,greninja,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png,"['water', 'dark']"
+4.9,Giratina,generation-iv,487,True,False,giratina-altered,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png,"['ghost', 'dragon']"
+4.79,Raichu,generation-i,26,False,False,raichu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png,['electric']
+4.7,Vulpix,generation-i,37,False,False,vulpix,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png,['fire']
+4.67,Sylveon,generation-vi,700,False,False,sylveon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png,['fairy']
+4.65,Deoxys,generation-iii,386,False,True,deoxys-normal,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/386.png,['psychic']
+4.55,Pichu,generation-ii,172,False,False,pichu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png,['electric']
+4.51,Garchomp,generation-iv,445,False,False,garchomp,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png,"['dragon', 'ground']"
+4.51,Espeon,generation-ii,196,False,False,espeon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/196.png,['psychic']
+4.49,Jigglypuff,generation-i,39,False,False,jigglypuff,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png,"['normal', 'fairy']"
+4.24,Ho-Oh,generation-ii,250,True,False,ho-oh,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/250.png,"['fire', 'flying']"
+4.08,Lapras,generation-i,131,False,False,lapras,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png,"['water', 'ice']"
+3.86,Dialga,generation-iv,483,True,False,dialga,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png,"['steel', 'dragon']"
+3.77,Blastoise,generation-i,9,False,False,blastoise,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png,['water']
+3.77,Groudon,generation-iii,383,True,False,groudon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/383.png,['ground']
+3.75,Darkrai,generation-iv,491,False,True,darkrai,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/491.png,['dark']
+3.68,Tyranitar,generation-ii,248,False,False,tyranitar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png,"['rock', 'dark']"
+3.61,Venusaur,generation-i,3,False,False,venusaur,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png,"['grass', 'poison']"
+3.6,Dratini,generation-i,147,False,False,dratini,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png,['dragon']
+3.57,Zapdos,generation-i,145,True,False,zapdos,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png,"['electric', 'flying']"
+3.54,Palkia,generation-iv,484,True,False,palkia,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/484.png,"['water', 'dragon']"
+3.52,Slowpoke,generation-i,79,False,False,slowpoke,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png,"['water', 'psychic']"
+3.47,Onix,generation-i,95,False,False,onix,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png,"['rock', 'ground']"
+3.39,Articuno,generation-i,144,True,False,articuno,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png,"['ice', 'flying']"
+3.35,Vaporeon,generation-i,134,False,False,vaporeon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png,['water']
+3.33,Haunter,generation-i,93,False,False,haunter,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png,"['ghost', 'poison']"
+3.3,Psyduck,generation-i,54,False,False,psyduck,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png,['water']
+3.21,Feebas,generation-iii,349,False,False,feebas,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/349.png,['water']
+3.2,Togepi,generation-ii,175,False,False,togepi,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/175.png,['fairy']
+3.13,Moltres,generation-i,146,True,False,moltres,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png,"['fire', 'flying']"
+3.12,Salamence,generation-iii,373,False,False,salamence,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png,"['dragon', 'flying']"
+3.12,Koffing,generation-i,109,False,False,koffing,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png,['poison']
+3.0,Riolu,generation-iv,447,False,False,riolu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/447.png,['fighting']
+2.88,Mudkip,generation-iii,258,False,False,mudkip,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png,['water']
+2.86,Scizor,generation-ii,212,False,False,scizor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/212.png,"['bug', 'steel']"
+2.85,Arcanine,generation-i,59,False,False,arcanine,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png,['fire']
+2.85,Rotom,generation-iv,479,False,False,rotom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png,"['electric', 'ghost']"
+2.82,Dragonair,generation-i,148,False,False,dragonair,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png,['dragon']
+2.81,Suicune,generation-ii,245,True,False,suicune,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/245.png,['water']
+2.74,Kyogre,generation-iii,382,True,False,kyogre,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/382.png,['water']
+2.68,Chansey,generation-i,113,False,False,chansey,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png,['normal']
+2.63,Jirachi,generation-iii,385,False,True,jirachi,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/385.png,"['steel', 'psychic']"
+2.57,Latios,generation-iii,381,True,False,latios,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png,"['dragon', 'psychic']"
+2.56,Unown,generation-ii,201,False,False,unown,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/201.png,['psychic']
+2.55,Glaceon,generation-iv,471,False,False,glaceon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png,['ice']
+2.51,Latias,generation-iii,380,True,False,latias,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/380.png,"['dragon', 'psychic']"
+2.49,Milotic,generation-iii,350,False,False,milotic,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png,['water']
+2.43,Jynx,generation-i,124,False,False,jynx,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png,"['ice', 'psychic']"
+2.41,Absol,generation-iii,359,False,False,absol,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png,['dark']
+2.41,Piplup,generation-iv,393,False,False,piplup,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png,['water']
+2.35,Kyurem,generation-v,646,True,False,kyurem,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/646.png,"['dragon', 'ice']"
+2.29,Metagross,generation-iii,376,False,False,metagross,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/376.png,"['steel', 'psychic']"
+2.27,Aerodactyl,generation-i,142,False,False,aerodactyl,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png,"['rock', 'flying']"
+2.26,Gible,generation-iv,443,False,False,gible,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/443.png,"['dragon', 'ground']"
+2.23,Geodude,generation-i,74,False,False,geodude,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png,"['rock', 'ground']"
+2.21,Scyther,generation-i,123,False,False,scyther,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png,"['bug', 'flying']"
+2.21,Zygarde,generation-vi,718,True,False,zygarde-50,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/718.png,"['dragon', 'ground']"
+2.18,Growlithe,generation-i,58,False,False,growlithe,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png,['fire']
+2.15,Kadabra,generation-i,64,False,False,kadabra,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png,['psychic']
+2.12,Leafeon,generation-iv,470,False,False,leafeon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/470.png,['grass']
+2.03,Zoroark,generation-v,571,False,False,zoroark,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png,['dark']
+2.02,Shaymin,generation-iv,492,False,True,shaymin-land,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/492.png,['grass']
+2.02,Tauros,generation-i,128,False,False,tauros,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png,['normal']
+2.01,Torchic,generation-iii,255,False,False,torchic,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/255.png,['fire']
+2.0,Flareon,generation-i,136,False,False,flareon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png,['fire']
+1.99,Ninetales,generation-i,38,False,False,ninetales,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png,['fire']
+1.98,Lopunny,generation-iv,428,False,False,lopunny,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/428.png,['normal']
+1.91,Cubone,generation-i,104,False,False,cubone,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png,['ground']
+1.91,Entei,generation-ii,244,True,False,entei,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/244.png,['fire']
+1.91,Kangaskhan,generation-i,115,False,False,kangaskhan,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png,['normal']
+1.9,Zekrom,generation-v,644,True,False,zekrom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/644.png,"['dragon', 'electric']"
+1.87,Heracross,generation-ii,214,False,False,heracross,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/214.png,"['bug', 'fighting']"
+1.84,Gastly,generation-i,92,False,False,gastly,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png,"['ghost', 'poison']"
+1.83,Crobat,generation-ii,169,False,False,crobat,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/169.png,"['poison', 'flying']"
+1.83,Pidgeot,generation-i,18,False,False,pidgeot,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png,"['normal', 'flying']"
+1.8,Sneasel,generation-ii,215,False,False,sneasel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/215.png,"['dark', 'ice']"
+1.78,Zorua,generation-v,570,False,False,zorua,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/570.png,['dark']
+1.77,Jolteon,generation-i,135,False,False,jolteon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png,['electric']
+1.76,Cyndaquil,generation-ii,155,False,False,cyndaquil,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png,['fire']
+1.75,Raikou,generation-ii,243,True,False,raikou,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/243.png,['electric']
+1.73,Swampert,generation-iii,260,False,False,swampert,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/260.png,"['water', 'ground']"
+1.7,Charmeleon,generation-i,5,False,False,charmeleon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png,['fire']
+1.7,Sableye,generation-iii,302,False,False,sableye,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/302.png,"['dark', 'ghost']"
+1.69,Mankey,generation-i,56,False,False,mankey,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png,['fighting']
+1.68,Pidgey,generation-i,16,False,False,pidgey,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png,"['normal', 'flying']"
+1.67,Totodile,generation-ii,158,False,False,totodile,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png,['water']
+1.66,Flygon,generation-iii,330,False,False,flygon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/330.png,"['ground', 'dragon']"
+1.66,Porygon,generation-i,137,False,False,porygon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png,['normal']
+1.65,Infernape,generation-iv,392,False,False,infernape,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/392.png,"['fire', 'fighting']"
+1.65,Hoopa,generation-vi,720,False,True,hoopa,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/720.png,"['psychic', 'ghost']"
+1.64,Victini,generation-v,494,False,True,victini,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/494.png,"['psychic', 'fire']"
+1.63,Nidoking,generation-i,34,False,False,nidoking,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png,"['poison', 'ground']"
+1.63,Gallade,generation-iv,475,False,False,gallade,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png,"['psychic', 'fighting']"
+1.62,Heatran,generation-iv,485,True,False,heatran,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png,"['fire', 'steel']"
+1.62,Mr. Mime,generation-i,122,False,False,mr-mime,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png,"['psychic', 'fairy']"
+1.61,Aggron,generation-iii,306,False,False,aggron,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/306.png,"['steel', 'rock']"
+1.59,Oshawott,generation-v,501,False,False,oshawott,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/501.png,['water']
+1.57,Typhlosion,generation-ii,157,False,False,typhlosion,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png,['fire']
+1.56,Regigigas,generation-iv,486,True,False,regigigas,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/486.png,['normal']
+1.54,Skarmory,generation-ii,227,False,False,skarmory,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png,"['steel', 'flying']"
+1.53,Ponyta,generation-i,77,False,False,ponyta,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png,['fire']
+1.52,Togekiss,generation-iv,468,False,False,togekiss,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/468.png,"['fairy', 'flying']"
+1.51,Magmar,generation-i,126,False,False,magmar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png,['fire']
+1.5,Zacian,generation-viii,888,True,False,zacian,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/888.png,['fairy']
+1.5,Genesect,generation-v,649,False,True,genesect,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png,"['bug', 'steel']"
+1.46,Goodra,generation-vi,706,False,False,goodra,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/706.png,['dragon']
+1.46,Chikorita,generation-ii,152,False,False,chikorita,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png,['grass']
+1.42,Seaking,generation-i,119,False,False,seaking,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/119.png,['water']
+1.42,Nidoranâ™‚,generation-i,32,False,False,nidoran-m,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png,['poison']
+1.42,Marowak,generation-i,105,False,False,marowak,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png,['ground']
+1.42,Snivy,generation-v,495,False,False,snivy,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png,['grass']
+1.41,Hydreigon,generation-v,635,False,False,hydreigon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png,"['dark', 'dragon']"
+1.41,Axew,generation-v,610,False,False,axew,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/610.png,['dragon']
+1.41,Shinx,generation-iv,403,False,False,shinx,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/403.png,['electric']
+1.38,Exeggutor,generation-i,103,False,False,exeggutor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png,"['grass', 'psychic']"
+1.38,Virizion,generation-v,640,True,False,virizion,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/640.png,"['grass', 'fighting']"
+1.36,Rhyperior,generation-iv,464,False,False,rhyperior,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/464.png,"['ground', 'rock']"
+1.36,Magneton,generation-i,82,False,False,magneton,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png,"['electric', 'steel']"
+1.36,Zubat,generation-i,41,False,False,zubat,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png,"['poison', 'flying']"
+1.35,Clefairy,generation-i,35,False,False,clefairy,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png,['fairy']
+1.35,Mimikyu,generation-vii,778,False,False,mimikyu-disguised,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png,"['ghost', 'fairy']"
+1.34,Rattata,generation-i,19,False,False,rattata,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png,['normal']
+1.33,Xerneas,generation-vi,716,True,False,xerneas,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/716.png,['fairy']
+1.33,Machamp,generation-i,68,False,False,machamp,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png,['fighting']
+1.33,Ampharos,generation-ii,181,False,False,ampharos,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/181.png,['electric']
+1.33,Empoleon,generation-iv,395,False,False,empoleon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/395.png,"['water', 'steel']"
+1.32,Cresselia,generation-iv,488,True,False,cresselia,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/488.png,['psychic']
+1.32,Rhydon,generation-i,112,False,False,rhydon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png,"['ground', 'rock']"
+1.32,Shedinja,generation-iii,292,False,False,shedinja,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/292.png,"['bug', 'ghost']"
+1.32,Chimchar,generation-iv,390,False,False,chimchar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png,['fire']
+1.31,Electabuzz,generation-i,125,False,False,electabuzz,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png,['electric']
+1.3,Munchlax,generation-iv,446,False,False,munchlax,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png,['normal']
+1.29,Weavile,generation-iv,461,False,False,weavile,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png,"['dark', 'ice']"
+1.29,Haxorus,generation-v,612,False,False,haxorus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/612.png,['dragon']
+1.29,Landorus,generation-v,645,True,False,landorus-incarnate,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png,"['ground', 'flying']"
+1.26,Bagon,generation-iii,371,False,False,bagon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/371.png,['dragon']
+1.25,Machop,generation-i,66,False,False,machop,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png,['fighting']
+1.25,Slaking,generation-iii,289,False,False,slaking,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/289.png,['normal']
+1.25,Diglett,generation-i,50,False,False,diglett,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png,['ground']
+1.24,Ralts,generation-iii,280,False,False,ralts,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/280.png,"['psychic', 'fairy']"
+1.23,Wobbuffet,generation-ii,202,False,False,wobbuffet,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/202.png,['psychic']
+1.23,Volcarona,generation-v,637,False,False,volcarona,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/637.png,"['bug', 'fire']"
+1.22,Caterpie,generation-i,10,False,False,caterpie,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png,['bug']
+1.22,Slowbro,generation-i,80,False,False,slowbro,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png,"['water', 'psychic']"
+1.22,Roselia,generation-iii,315,False,False,roselia,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/315.png,"['grass', 'poison']"
+1.21,Aegislash,generation-vi,681,False,False,aegislash-shield,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/681.png,"['steel', 'ghost']"
+1.21,Houndoom,generation-ii,229,False,False,houndoom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/229.png,"['dark', 'fire']"
+1.21,Froakie,generation-vi,656,False,False,froakie,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/656.png,['water']
+1.2,Diancie,generation-vi,719,False,True,diancie,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/719.png,"['rock', 'fairy']"
+1.2,Manaphy,generation-iv,490,False,True,manaphy,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/490.png,['water']
+1.19,Steelix,generation-ii,208,False,False,steelix,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png,"['steel', 'ground']"
+1.19,Magnezone,generation-iv,462,False,False,magnezone,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png,"['electric', 'steel']"
+1.19,Turtwig,generation-iv,387,False,False,turtwig,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png,['grass']
+1.18,Magnemite,generation-i,81,False,False,magnemite,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png,"['electric', 'steel']"
+1.18,Larvitar,generation-ii,246,False,False,larvitar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png,"['rock', 'ground']"
+1.18,Torterra,generation-iv,389,False,False,torterra,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/389.png,"['grass', 'ground']"
+1.18,Starmie,generation-i,121,False,False,starmie,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png,"['water', 'psychic']"
+1.17,Rhyhorn,generation-i,111,False,False,rhyhorn,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/111.png,"['ground', 'rock']"
+1.16,Pinsir,generation-i,127,False,False,pinsir,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/127.png,['bug']
+1.15,Tepig,generation-v,498,False,False,tepig,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/498.png,['fire']
+1.14,Golbat,generation-i,42,False,False,golbat,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png,"['poison', 'flying']"
+1.13,Yveltal,generation-vi,717,True,False,yveltal,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/717.png,"['dark', 'flying']"
+1.13,Cloyster,generation-i,91,False,False,cloyster,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png,"['water', 'ice']"
+1.12,Trapinch,generation-iii,328,False,False,trapinch,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/328.png,['ground']
+1.12,Froslass,generation-iv,478,False,False,froslass,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png,"['ice', 'ghost']"
+1.11,Kirlia,generation-iii,281,False,False,kirlia,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/281.png,"['psychic', 'fairy']"
+1.11,Abra,generation-i,63,False,False,abra,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/63.png,['psychic']
+1.11,Fennekin,generation-vi,653,False,False,fennekin,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png,['fire']
+1.1,Deino,generation-v,633,False,False,deino,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/633.png,"['dark', 'dragon']"
+1.1,Registeel,generation-iii,379,True,False,registeel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/379.png,['steel']
+1.1,Gligar,generation-ii,207,False,False,gligar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/207.png,"['ground', 'flying']"
+1.09,Mareep,generation-ii,179,False,False,mareep,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/179.png,['electric']
+1.08,Poliwag,generation-i,60,False,False,poliwag,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png,['water']
+1.08,Budew,generation-iv,406,False,False,budew,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/406.png,"['grass', 'poison']"
+1.08,Uxie,generation-iv,480,True,False,uxie,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/480.png,['psychic']
+1.06,Bidoof,generation-iv,399,False,False,bidoof,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/399.png,['normal']
+1.06,Regirock,generation-iii,377,True,False,regirock,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/377.png,['rock']
+1.05,Regice,generation-iii,378,True,False,regice,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/378.png,['ice']
+1.05,Roserade,generation-iv,407,False,False,roserade,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/407.png,"['grass', 'poison']"
+1.05,Keldeo,generation-v,647,False,True,keldeo-ordinary,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/647.png,"['water', 'fighting']"
+1.05,Machoke,generation-i,67,False,False,machoke,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png,['fighting']
+1.05,Snorunt,generation-iii,361,False,False,snorunt,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/361.png,['ice']
+1.02,Breloom,generation-iii,286,False,False,breloom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/286.png,"['grass', 'fighting']"
+1.02,Chandelure,generation-v,609,False,False,chandelure,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/609.png,"['ghost', 'fire']"
+1.02,Gliscor,generation-iv,472,False,False,gliscor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/472.png,"['ground', 'flying']"
+1.02,Buneary,generation-iv,427,False,False,buneary,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/427.png,['normal']
+1.01,Mawile,generation-iii,303,False,False,mawile,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/303.png,"['steel', 'fairy']"
+1.01,Samurott,generation-v,503,False,False,samurott,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/503.png,['water']
+1.01,Butterfree,generation-i,12,False,False,butterfree,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png,"['bug', 'flying']"
+1.01,Mesprit,generation-iv,481,True,False,mesprit,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/481.png,['psychic']
+1.01,Pachirisu,generation-iv,417,False,False,pachirisu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/417.png,['electric']
+1.0,Staryu,generation-i,120,False,False,staryu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png,['water']
+1.0,Azelf,generation-iv,482,True,False,azelf,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/482.png,['psychic']
+1.0,Sceptile,generation-iii,254,False,False,sceptile,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png,['grass']
+1.0,Bellsprout,generation-i,69,False,False,bellsprout,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png,"['grass', 'poison']"
+0.99,Goomy,generation-vi,704,False,False,goomy,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png,['dragon']
+0.99,Gabite,generation-iv,444,False,False,gabite,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png,"['dragon', 'ground']"
+0.99,Lickitung,generation-i,108,False,False,lickitung,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/108.png,['normal']
+0.99,Swablu,generation-iii,333,False,False,swablu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/333.png,"['normal', 'flying']"
+0.98,Marill,generation-ii,183,False,False,marill,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/183.png,"['water', 'fairy']"
+0.98,Excadrill,generation-v,530,False,False,excadrill,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/530.png,"['ground', 'steel']"
+0.98,Combee,generation-iv,415,False,False,combee,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/415.png,"['bug', 'flying']"
+0.98,Thundurus,generation-v,642,True,False,thundurus-incarnate,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/642.png,"['electric', 'flying']"
+0.96,Houndour,generation-ii,228,False,False,houndour,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/228.png,"['dark', 'fire']"
+0.96,Rapidash,generation-i,78,False,False,rapidash,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png,['fire']
+0.96,Tyrogue,generation-ii,236,False,False,tyrogue,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/236.png,['fighting']
+0.95,Blissey,generation-ii,242,False,False,blissey,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png,['normal']
+0.95,Pidgeotto,generation-i,17,False,False,pidgeotto,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png,"['normal', 'flying']"
+0.95,Togetic,generation-ii,176,False,False,togetic,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png,"['fairy', 'flying']"
+0.95,Horsea,generation-i,116,False,False,horsea,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/116.png,['water']
+0.94,Tangela,generation-i,114,False,False,tangela,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/114.png,['grass']
+0.93,Necrozma,generation-vii,800,True,False,necrozma,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/800.png,['psychic']
+0.93,Drowzee,generation-i,96,False,False,drowzee,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png,['psychic']
+0.93,Mamoswine,generation-iv,473,False,False,mamoswine,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png,"['ice', 'ground']"
+0.93,Wurmple,generation-iii,265,False,False,wurmple,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/265.png,['bug']
+0.92,Drifloon,generation-iv,425,False,False,drifloon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/425.png,"['ghost', 'flying']"
+0.92,Litwick,generation-v,607,False,False,litwick,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/607.png,"['ghost', 'fire']"
+0.91,Dugtrio,generation-i,51,False,False,dugtrio,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png,['ground']
+0.91,Altaria,generation-iii,334,False,False,altaria,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/334.png,"['dragon', 'flying']"
+0.91,Castform,generation-iii,351,False,False,castform,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/351.png,['normal']
+0.91,Voltorb,generation-i,100,False,False,voltorb,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png,['electric']
+0.91,Starly,generation-iv,396,False,False,starly,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/396.png,"['normal', 'flying']"
+0.91,Noibat,generation-vi,714,False,False,noibat,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/714.png,"['flying', 'dragon']"
+0.91,Electivire,generation-iv,466,False,False,electivire,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/466.png,['electric']
+0.91,Elekid,generation-ii,239,False,False,elekid,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/239.png,['electric']
+0.91,Porygon-Z,generation-iv,474,False,False,porygon-z,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png,['normal']
+0.91,Banette,generation-iii,354,False,False,banette,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/354.png,['ghost']
+0.91,Emolga,generation-v,587,False,False,emolga,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/587.png,"['electric', 'flying']"
+0.9,Drapion,generation-iv,452,False,False,drapion,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/452.png,"['poison', 'dark']"
+0.9,Gastrodon,generation-iv,423,False,False,gastrodon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/423.png,"['water', 'ground']"
+0.9,Meganium,generation-ii,154,False,False,meganium,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png,['grass']
+0.9,Rockruff,generation-vii,744,False,False,rockruff,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/744.png,['rock']
+0.9,Azumarill,generation-ii,184,False,False,azumarill,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png,"['water', 'fairy']"
+0.89,Tornadus,generation-v,641,True,False,tornadus-incarnate,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/641.png,['flying']
+0.89,Hitmonlee,generation-i,106,False,False,hitmonlee,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png,['fighting']
+0.89,Poliwhirl,generation-i,61,False,False,poliwhirl,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png,['water']
+0.89,Buizel,generation-iv,418,False,False,buizel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/418.png,['water']
+0.88,Rowlet,generation-vii,722,False,False,rowlet,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png,"['grass', 'flying']"
+0.88,Grimer,generation-i,88,False,False,grimer,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/88.png,['poison']
+0.88,Quagsire,generation-ii,195,False,False,quagsire,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/195.png,"['water', 'ground']"
+0.87,Mismagius,generation-iv,429,False,False,mismagius,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/429.png,['ghost']
+0.87,Feraligatr,generation-ii,160,False,False,feraligatr,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png,['water']
+0.86,Zamazenta,generation-viii,889,True,False,zamazenta,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/889.png,['fighting']
+0.86,Goldeen,generation-i,118,False,False,goldeen,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png,['water']
+0.86,Magmortar,generation-iv,467,False,False,magmortar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/467.png,['fire']
+0.85,Duskull,generation-iii,355,False,False,duskull,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/355.png,['ghost']
+0.85,Hawlucha,generation-vi,701,False,False,hawlucha,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/701.png,"['fighting', 'flying']"
+0.85,Wartortle,generation-i,8,False,False,wartortle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png,['water']
+0.85,Cobalion,generation-v,638,True,False,cobalion,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png,"['steel', 'fighting']"
+0.85,Terrakion,generation-v,639,True,False,terrakion,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/639.png,"['rock', 'fighting']"
+0.85,Inkay,generation-vi,686,False,False,inkay,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/686.png,"['dark', 'psychic']"
+0.84,Beldum,generation-iii,374,False,False,beldum,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/374.png,"['steel', 'psychic']"
+0.84,Hitmonchan,generation-i,107,False,False,hitmonchan,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png,['fighting']
+0.84,Pancham,generation-vi,674,False,False,pancham,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png,['fighting']
+0.84,Nidorino,generation-i,33,False,False,nidorino,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/33.png,['poison']
+0.84,Bisharp,generation-v,625,False,False,bisharp,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png,"['dark', 'steel']"
+0.84,Zigzagoon,generation-iii,263,False,False,zigzagoon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/263.png,['normal']
+0.84,Nidoqueen,generation-i,31,False,False,nidoqueen,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png,"['poison', 'ground']"
+0.84,Croagunk,generation-iv,453,False,False,croagunk,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/453.png,"['poison', 'fighting']"
+0.84,Talonflame,generation-vi,663,False,False,talonflame,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/663.png,"['fire', 'flying']"
+0.84,Metapod,generation-i,11,False,False,metapod,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png,['bug']
+0.83,Abomasnow,generation-iv,460,False,False,abomasnow,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/460.png,"['grass', 'ice']"
+0.83,Nosepass,generation-iii,299,False,False,nosepass,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/299.png,['rock']
+0.83,Staraptor,generation-iv,398,False,False,staraptor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/398.png,"['normal', 'flying']"
+0.82,Audino,generation-v,531,False,False,audino,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/531.png,['normal']
+0.82,Kingdra,generation-ii,230,False,False,kingdra,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/230.png,"['water', 'dragon']"
+0.82,Noivern,generation-vi,715,False,False,noivern,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/715.png,"['flying', 'dragon']"
+0.82,Blaziken,generation-iii,257,False,False,blaziken,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png,"['fire', 'fighting']"
+0.82,Miltank,generation-ii,241,False,False,miltank,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/241.png,['normal']
+0.82,Farfetchâ€™d,generation-i,83,False,False,farfetchd,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png,"['normal', 'flying']"
+0.82,Dusknoir,generation-iv,477,False,False,dusknoir,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/477.png,['ghost']
+0.81,Delphox,generation-vi,655,False,False,delphox,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/655.png,"['fire', 'psychic']"
+0.81,Ferrothorn,generation-v,598,False,False,ferrothorn,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/598.png,"['grass', 'steel']"
+0.81,Poliwrath,generation-i,62,False,False,poliwrath,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png,"['water', 'fighting']"
+0.81,Graveler,generation-i,75,False,False,graveler,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/75.png,"['rock', 'ground']"
+0.81,Arbok,generation-i,24,False,False,arbok,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png,['poison']
+0.81,Ivysaur,generation-i,2,False,False,ivysaur,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png,"['grass', 'poison']"
+0.81,Primeape,generation-i,57,False,False,primeape,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png,['fighting']
+0.81,Nincada,generation-iii,290,False,False,nincada,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/290.png,"['bug', 'ground']"
+0.8,Honedge,generation-vi,679,False,False,honedge,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/679.png,"['steel', 'ghost']"
+0.8,Larvesta,generation-v,636,False,False,larvesta,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/636.png,"['bug', 'fire']"
+0.8,Zangoose,generation-iii,335,False,False,zangoose,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png,['normal']
+0.8,Luxio,generation-iv,404,False,False,luxio,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/404.png,['electric']
+0.79,Scraggy,generation-v,559,False,False,scraggy,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/559.png,"['dark', 'fighting']"
+0.78,Skitty,generation-iii,300,False,False,skitty,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/300.png,['normal']
+0.77,Wigglytuff,generation-i,40,False,False,wigglytuff,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png,"['normal', 'fairy']"
+0.77,Sandshrew,generation-i,27,False,False,sandshrew,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png,['ground']
+0.77,Pupitar,generation-ii,247,False,False,pupitar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/247.png,"['rock', 'ground']"
+0.77,Ludicolo,generation-iii,272,False,False,ludicolo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/272.png,"['water', 'grass']"
+0.77,Chespin,generation-vi,650,False,False,chespin,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png,['grass']
+0.77,Reshiram,generation-v,643,True,False,reshiram,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png,"['dragon', 'fire']"
+0.77,Whimsicott,generation-v,547,False,False,whimsicott,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png,"['grass', 'fairy']"
+0.77,Serperior,generation-v,497,False,False,serperior,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/497.png,['grass']
+0.76,Bronzong,generation-iv,437,False,False,bronzong,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/437.png,"['steel', 'psychic']"
+0.76,Emboar,generation-v,500,False,False,emboar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png,"['fire', 'fighting']"
+0.76,Electrike,generation-iii,309,False,False,electrike,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/309.png,['electric']
+0.76,Smeargle,generation-ii,235,False,False,smeargle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/235.png,['normal']
+0.76,Dunsparce,generation-ii,206,False,False,dunsparce,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/206.png,['normal']
+0.75,Gloom,generation-i,44,False,False,gloom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png,"['grass', 'poison']"
+0.75,Wooper,generation-ii,194,False,False,wooper,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/194.png,"['water', 'ground']"
+0.75,Sandile,generation-v,551,False,False,sandile,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/551.png,"['ground', 'dark']"
+0.74,Vivillon,generation-vi,666,False,False,vivillon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/666.png,"['bug', 'flying']"
+0.74,Darmanitan,generation-v,555,False,False,darmanitan-standard,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/555.png,['fire']
+0.73,Hypno,generation-i,97,False,False,hypno,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png,['psychic']
+0.72,Treecko,generation-iii,252,False,False,treecko,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png,['grass']
+0.72,Hippowdon,generation-iv,450,False,False,hippowdon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/450.png,['ground']
+0.72,Aron,generation-iii,304,False,False,aron,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/304.png,"['steel', 'rock']"
+0.72,Glalie,generation-iii,362,False,False,glalie,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/362.png,['ice']
+0.72,Braviary,generation-v,628,False,False,braviary,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/628.png,"['normal', 'flying']"
+0.72,Eelektross,generation-v,604,False,False,eelektross,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/604.png,['electric']
+0.71,Meowth,generation-i,52,False,False,meowth,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png,['normal']
+0.71,Dedenne,generation-vi,702,False,False,dedenne,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/702.png,"['electric', 'fairy']"
+0.71,Volcanion,generation-vi,721,False,True,volcanion,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png,"['fire', 'water']"
+0.71,Shroomish,generation-iii,285,False,False,shroomish,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/285.png,['grass']
+0.71,Eternatus,generation-viii,890,True,False,eternatus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/890.png,"['poison', 'dragon']"
+0.71,Burmy,generation-iv,412,False,False,burmy,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/412.png,['bug']
+0.7,Slowking,generation-ii,199,False,False,slowking,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png,"['water', 'psychic']"
+0.7,Espurr,generation-vi,677,False,False,espurr,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/677.png,['psychic']
+0.7,Tyrunt,generation-vi,696,False,False,tyrunt,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/696.png,"['rock', 'dragon']"
+0.7,Cranidos,generation-iv,408,False,False,cranidos,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/408.png,['rock']
+0.7,Golurk,generation-v,623,False,False,golurk,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/623.png,"['ground', 'ghost']"
+0.7,Taillow,generation-iii,276,False,False,taillow,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/276.png,"['normal', 'flying']"
+0.69,Minccino,generation-v,572,False,False,minccino,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/572.png,['normal']
+0.69,Krookodile,generation-v,553,False,False,krookodile,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png,"['ground', 'dark']"
+0.69,Yamask,generation-v,562,False,False,yamask,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png,['ghost']
+0.69,Anorith,generation-iii,347,False,False,anorith,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/347.png,"['rock', 'bug']"
+0.69,Roggenrola,generation-v,524,False,False,roggenrola,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/524.png,['rock']
+0.69,Torkoal,generation-iii,324,False,False,torkoal,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/324.png,['fire']
+0.69,Fletchling,generation-vi,661,False,False,fletchling,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/661.png,"['normal', 'flying']"
+0.69,Happiny,generation-iv,440,False,False,happiny,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/440.png,['normal']
+0.68,Tentacool,generation-i,72,False,False,tentacool,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png,"['water', 'poison']"
+0.68,Slugma,generation-ii,218,False,False,slugma,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/218.png,['fire']
+0.68,Tentacruel,generation-i,73,False,False,tentacruel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png,"['water', 'poison']"
+0.68,Clefable,generation-i,36,False,False,clefable,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png,['fairy']
+0.68,Malamar,generation-vi,687,False,False,malamar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/687.png,"['dark', 'psychic']"
+0.68,Manectric,generation-iii,310,False,False,manectric,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/310.png,['electric']
+0.67,Beedrill,generation-i,15,False,False,beedrill,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png,"['bug', 'poison']"
+0.67,Seadra,generation-i,117,False,False,seadra,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/117.png,['water']
+0.67,Darumaka,generation-v,554,False,False,darumaka,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/554.png,['fire']
+0.67,Rufflet,generation-v,627,False,False,rufflet,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/627.png,"['normal', 'flying']"
+0.66,FlabÃ©bÃ©,generation-vi,669,False,False,flabebe,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/669.png,['fairy']
+0.66,Piloswine,generation-ii,221,False,False,piloswine,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/221.png,"['ice', 'ground']"
+0.66,Cherrim,generation-iv,421,False,False,cherrim,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/421.png,['grass']
+0.65,Lotad,generation-iii,270,False,False,lotad,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png,"['water', 'grass']"
+0.65,Spearow,generation-i,21,False,False,spearow,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png,"['normal', 'flying']"
+0.65,Tynamo,generation-v,602,False,False,tynamo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/602.png,['electric']
+0.65,Porygon2,generation-ii,233,False,False,porygon2,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/233.png,['normal']
+0.65,Scrafty,generation-v,560,False,False,scrafty,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/560.png,"['dark', 'fighting']"
+0.65,Conkeldurr,generation-v,534,False,False,conkeldurr,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png,['fighting']
+0.65,Stunfisk,generation-v,618,False,False,stunfisk,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/618.png,"['ground', 'electric']"
+0.65,Solosis,generation-v,577,False,False,solosis,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/577.png,['psychic']
+0.65,Meloetta,generation-v,648,False,True,meloetta-aria,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/648.png,"['normal', 'psychic']"
+0.65,Weezing,generation-i,110,False,False,weezing,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png,['poison']
+0.65,Hoothoot,generation-ii,163,False,False,hoothoot,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/163.png,"['normal', 'flying']"
+0.64,Phione,generation-iv,489,False,True,phione,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/489.png,['water']
+0.64,Klefki,generation-vi,707,False,False,klefki,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/707.png,"['steel', 'fairy']"
+0.64,Weedle,generation-i,13,False,False,weedle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png,"['bug', 'poison']"
+0.64,Dusclops,generation-iii,356,False,False,dusclops,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/356.png,['ghost']
+0.64,Spheal,generation-iii,363,False,False,spheal,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/363.png,"['ice', 'water']"
+0.64,Joltik,generation-v,595,False,False,joltik,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/595.png,"['bug', 'electric']"
+0.62,Magearna,generation-vii,801,False,True,magearna,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/801.png,"['steel', 'fairy']"
+0.62,Wingull,generation-iii,278,False,False,wingull,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png,"['water', 'flying']"
+0.62,Tyrantrum,generation-vi,697,False,False,tyrantrum,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png,"['rock', 'dragon']"
+0.62,Weepinbell,generation-i,70,False,False,weepinbell,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png,"['grass', 'poison']"
+0.62,Furfrou,generation-vi,676,False,False,furfrou,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/676.png,['normal']
+0.62,Slakoth,generation-iii,287,False,False,slakoth,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/287.png,['normal']
+0.62,Golem,generation-i,76,False,False,golem,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png,"['rock', 'ground']"
+0.61,Litleo,generation-vi,667,False,False,litleo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/667.png,"['fire', 'normal']"
+0.61,Munna,generation-v,517,False,False,munna,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png,['psychic']
+0.61,Druddigon,generation-v,621,False,False,druddigon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/621.png,['dragon']
+0.6,Furret,generation-ii,162,False,False,furret,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png,['normal']
+0.6,Krabby,generation-i,98,False,False,krabby,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png,['water']
+0.6,Meowstic,generation-vi,678,False,False,meowstic-male,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/678.png,['psychic']
+0.6,Kabuto,generation-i,140,False,False,kabuto,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png,"['rock', 'water']"
+0.6,Exeggcute,generation-i,102,False,False,exeggcute,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png,"['grass', 'psychic']"
+0.59,Victreebel,generation-i,71,False,False,victreebel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png,"['grass', 'poison']"
+0.59,Cradily,generation-iii,346,False,False,cradily,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/346.png,"['rock', 'grass']"
+0.59,Grovyle,generation-iii,253,False,False,grovyle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/253.png,['grass']
+0.59,Pidove,generation-v,519,False,False,pidove,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/519.png,"['normal', 'flying']"
+0.59,Misdreavus,generation-ii,200,False,False,misdreavus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/200.png,['ghost']
+0.59,Woobat,generation-v,527,False,False,woobat,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/527.png,"['psychic', 'flying']"
+0.58,Quilava,generation-ii,156,False,False,quilava,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png,['fire']
+0.58,Omanyte,generation-i,138,False,False,omanyte,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png,"['rock', 'water']"
+0.58,Hitmontop,generation-ii,237,False,False,hitmontop,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/237.png,['fighting']
+0.58,Mightyena,generation-iii,262,False,False,mightyena,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/262.png,['dark']
+0.57,Petilil,generation-v,548,False,False,petilil,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/548.png,['grass']
+0.57,Bronzor,generation-iv,436,False,False,bronzor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/436.png,"['steel', 'psychic']"
+0.57,Lillipup,generation-v,506,False,False,lillipup,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png,['normal']
+0.57,Phanpy,generation-ii,231,False,False,phanpy,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/231.png,['ground']
+0.57,Sigilyph,generation-v,561,False,False,sigilyph,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/561.png,"['psychic', 'flying']"
+0.57,Deerling,generation-v,585,False,False,deerling,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png,"['normal', 'grass']"
+0.57,Drifblim,generation-iv,426,False,False,drifblim,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/426.png,"['ghost', 'flying']"
+0.57,Corviknight,generation-viii,823,False,False,corviknight,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/823.png,"['flying', 'steel']"
+0.57,Honchkrow,generation-iv,430,False,False,honchkrow,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/430.png,"['dark', 'flying']"
+0.56,Toxicroak,generation-iv,454,False,False,toxicroak,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/454.png,"['poison', 'fighting']"
+0.56,Scolipede,generation-v,545,False,False,scolipede,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/545.png,"['bug', 'poison']"
+0.56,Dragapult,generation-viii,887,False,False,dragapult,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/887.png,"['dragon', 'ghost']"
+0.56,Braixen,generation-vi,654,False,False,braixen,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/654.png,['fire']
+0.56,Raticate,generation-i,20,False,False,raticate,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png,['normal']
+0.56,Archen,generation-v,566,False,False,archen,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png,"['rock', 'flying']"
+0.56,Kakuna,generation-i,14,False,False,kakuna,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png,"['bug', 'poison']"
+0.55,Galvantula,generation-v,596,False,False,galvantula,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/596.png,"['bug', 'electric']"
+0.55,Surskit,generation-iii,283,False,False,surskit,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/283.png,"['bug', 'water']"
+0.55,Amaura,generation-vi,698,False,False,amaura,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/698.png,"['rock', 'ice']"
+0.55,Floette,generation-vi,670,False,False,floette,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/670.png,['fairy']
+0.55,Politoed,generation-ii,186,False,False,politoed,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/186.png,['water']
+0.55,Cottonee,generation-v,546,False,False,cottonee,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/546.png,"['grass', 'fairy']"
+0.55,Pineco,generation-ii,204,False,False,pineco,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/204.png,['bug']
+0.55,Hoppip,generation-ii,187,False,False,hoppip,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/187.png,"['grass', 'flying']"
+0.54,Pawniard,generation-v,624,False,False,pawniard,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/624.png,"['dark', 'steel']"
+0.54,Litten,generation-vii,725,False,False,litten,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/725.png,['fire']
+0.54,Lilligant,generation-v,549,False,False,lilligant,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/549.png,['grass']
+0.54,Trevenant,generation-vi,709,False,False,trevenant,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/709.png,"['ghost', 'grass']"
+0.54,Murkrow,generation-ii,198,False,False,murkrow,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/198.png,"['dark', 'flying']"
+0.53,Clamperl,generation-iii,366,False,False,clamperl,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/366.png,['water']
+0.52,Noctowl,generation-ii,164,False,False,noctowl,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/164.png,"['normal', 'flying']"
+0.52,Skorupi,generation-iv,451,False,False,skorupi,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/451.png,"['poison', 'bug']"
+0.52,Dewgong,generation-i,87,False,False,dewgong,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png,"['water', 'ice']"
+0.51,Sudowoodo,generation-ii,185,False,False,sudowoodo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/185.png,['rock']
+0.51,Celebi,generation-ii,251,False,True,celebi,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png,"['psychic', 'grass']"
+0.51,Golduck,generation-i,55,False,False,golduck,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/55.png,['water']
+0.51,Cleffa,generation-ii,173,False,False,cleffa,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/173.png,['fairy']
+0.51,Kabutops,generation-i,141,False,False,kabutops,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png,"['rock', 'water']"
+0.51,Basculin,generation-v,550,False,False,basculin-red-striped,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png,['water']
+0.5,Gigalith,generation-v,526,False,False,gigalith,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/526.png,['rock']
+0.5,Carbink,generation-vi,703,False,False,carbink,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/703.png,"['rock', 'fairy']"
+0.5,Phantump,generation-vi,708,False,False,phantump,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/708.png,"['ghost', 'grass']"
+0.49,Medicham,generation-iii,308,False,False,medicham,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/308.png,"['fighting', 'psychic']"
+0.49,Forretress,generation-ii,205,False,False,forretress,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/205.png,"['bug', 'steel']"
+0.49,Golett,generation-v,622,False,False,golett,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/622.png,"['ground', 'ghost']"
+0.48,Koraidon,generation-ix,1007,True,False,koraidon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1007.png,"['fighting', 'dragon']"
+0.48,Archeops,generation-v,567,False,False,archeops,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png,"['rock', 'flying']"
+0.48,Sharpedo,generation-iii,319,False,False,sharpedo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/319.png,"['water', 'dark']"
+0.48,Corsola,generation-ii,222,False,False,corsola,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/222.png,"['water', 'rock']"
+0.48,Dragalge,generation-vi,691,False,False,dragalge,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/691.png,"['poison', 'dragon']"
+0.47,Vileplume,generation-i,45,False,False,vileplume,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png,"['grass', 'poison']"
+0.47,Flaaffy,generation-ii,180,False,False,flaaffy,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png,['electric']
+0.47,Pumpkaboo,generation-vi,710,False,False,pumpkaboo-average,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/710.png,"['ghost', 'grass']"
+0.47,Chatot,generation-iv,441,False,False,chatot,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/441.png,"['normal', 'flying']"
+0.47,Rampardos,generation-iv,409,False,False,rampardos,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/409.png,['rock']
+0.46,Doduo,generation-i,84,False,False,doduo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png,"['normal', 'flying']"
+0.46,Shiftry,generation-iii,275,False,False,shiftry,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/275.png,"['grass', 'dark']"
+0.46,Sliggoo,generation-vi,705,False,False,sliggoo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png,['dragon']
+0.46,Oddish,generation-i,43,False,False,oddish,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png,"['grass', 'poison']"
+0.46,Sunkern,generation-ii,191,False,False,sunkern,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/191.png,['grass']
+0.46,Claydol,generation-iii,344,False,False,claydol,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/344.png,"['ground', 'psychic']"
+0.45,Sentret,generation-ii,161,False,False,sentret,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png,['normal']
+0.45,Poochyena,generation-iii,261,False,False,poochyena,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png,['dark']
+0.45,Lycanroc,generation-vii,745,False,False,lycanroc-midday,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/745.png,['rock']
+0.44,Sandslash,generation-i,28,False,False,sandslash,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/28.png,['ground']
+0.44,Florges,generation-vi,671,False,False,florges,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/671.png,['fairy']
+0.44,Luxray,generation-iv,405,False,False,luxray,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png,['electric']
+0.44,Pelipper,generation-iii,279,False,False,pelipper,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/279.png,"['water', 'flying']"
+0.44,Mienshao,generation-v,620,False,False,mienshao,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/620.png,['fighting']
+0.43,Marshadow,generation-vii,802,False,True,marshadow,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/802.png,"['fighting', 'ghost']"
+0.43,Timburr,generation-v,532,False,False,timburr,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png,['fighting']
+0.43,Spiritomb,generation-iv,442,False,False,spiritomb,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/442.png,"['ghost', 'dark']"
+0.43,Amoonguss,generation-v,591,False,False,amoonguss,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/591.png,"['grass', 'poison']"
+0.43,Ursaring,generation-ii,217,False,False,ursaring,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png,['normal']
+0.43,Ferroseed,generation-v,597,False,False,ferroseed,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/597.png,"['grass', 'steel']"
+0.42,Shellder,generation-i,90,False,False,shellder,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png,['water']
+0.42,Brionne,generation-vii,729,False,False,brionne,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/729.png,['water']
+0.42,Purrloin,generation-v,509,False,False,purrloin,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/509.png,['dark']
+0.42,Lunala,generation-vii,792,True,False,lunala,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png,"['psychic', 'ghost']"
+0.42,Miraidon,generation-ix,1008,True,False,miraidon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1008.png,"['electric', 'dragon']"
+0.42,Shelgon,generation-iii,372,False,False,shelgon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png,['dragon']
+0.42,Venomoth,generation-i,49,False,False,venomoth,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/49.png,"['bug', 'poison']"
+0.41,Seviper,generation-iii,336,False,False,seviper,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png,['poison']
+0.41,Snover,generation-iv,459,False,False,snover,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/459.png,"['grass', 'ice']"
+0.41,Garbodor,generation-v,569,False,False,garbodor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png,['poison']
+0.41,Tympole,generation-v,535,False,False,tympole,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/535.png,['water']
+0.41,Aipom,generation-ii,190,False,False,aipom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/190.png,['normal']
+0.41,Girafarig,generation-ii,203,False,False,girafarig,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/203.png,"['normal', 'psychic']"
+0.41,Chesnaught,generation-vi,652,False,False,chesnaught,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/652.png,"['grass', 'fighting']"
+0.41,Duraludon,generation-viii,884,False,False,duraludon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/884.png,"['steel', 'dragon']"
+0.4,Pansage,generation-v,511,False,False,pansage,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/511.png,['grass']
+0.4,Nidoranâ™€,generation-i,29,False,False,nidoran-f,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/29.png,['poison']
+0.4,Omastar,generation-i,139,False,False,omastar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png,"['rock', 'water']"
+0.4,Reuniclus,generation-v,579,False,False,reuniclus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/579.png,['psychic']
+0.4,Donphan,generation-ii,232,False,False,donphan,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/232.png,['ground']
+0.4,Drilbur,generation-v,529,False,False,drilbur,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/529.png,['ground']
+0.4,Swinub,generation-ii,220,False,False,swinub,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/220.png,"['ice', 'ground']"
+0.4,Venipede,generation-v,543,False,False,venipede,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/543.png,"['bug', 'poison']"
+0.39,Pyroar,generation-vi,668,False,False,pyroar-male,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/668.png,"['fire', 'normal']"
+0.39,Decidueye,generation-vii,724,False,False,decidueye,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/724.png,"['grass', 'ghost']"
+0.39,Persian,generation-i,53,False,False,persian,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png,['normal']
+0.39,Pangoro,generation-vi,675,False,False,pangoro,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/675.png,"['fighting', 'dark']"
+0.38,Hariyama,generation-iii,297,False,False,hariyama,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png,['fighting']
+0.38,Mantine,generation-ii,226,False,False,mantine,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/226.png,"['water', 'flying']"
+0.38,Vikavolt,generation-vii,738,False,False,vikavolt,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/738.png,"['bug', 'electric']"
+0.38,Chingling,generation-iv,433,False,False,chingling,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/433.png,['psychic']
+0.38,Meowscarada,generation-ix,908,False,False,meowscarada,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/908.png,"['grass', 'dark']"
+0.38,Karrablast,generation-v,588,False,False,karrablast,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/588.png,['bug']
+0.38,Nuzleaf,generation-iii,274,False,False,nuzleaf,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/274.png,"['grass', 'dark']"
+0.38,Grubbin,generation-vii,736,False,False,grubbin,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png,['bug']
+0.38,Pansear,generation-v,513,False,False,pansear,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/513.png,['fire']
+0.38,Shuckle,generation-ii,213,False,False,shuckle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/213.png,"['bug', 'rock']"
+0.38,Bellossom,generation-ii,182,False,False,bellossom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/182.png,['grass']
+0.38,Ceruledge,generation-ix,937,False,False,ceruledge,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/937.png,"['fire', 'ghost']"
+0.37,Gothitelle,generation-v,576,False,False,gothitelle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png,['psychic']
+0.37,Cherubi,generation-iv,420,False,False,cherubi,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/420.png,['grass']
+0.37,Boldore,generation-v,525,False,False,boldore,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/525.png,['rock']
+0.37,Swirlix,generation-vi,684,False,False,swirlix,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/684.png,['fairy']
+0.37,Avalugg,generation-vi,713,False,False,avalugg,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/713.png,['ice']
+0.36,Lairon,generation-iii,305,False,False,lairon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/305.png,"['steel', 'rock']"
+0.36,Seismitoad,generation-v,537,False,False,seismitoad,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png,"['water', 'ground']"
+0.36,Helioptile,generation-vi,694,False,False,helioptile,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/694.png,"['electric', 'normal']"
+0.36,Cofagrigus,generation-v,563,False,False,cofagrigus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/563.png,['ghost']
+0.36,Solrock,generation-iii,338,False,False,solrock,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png,"['rock', 'psychic']"
+0.36,Trubbish,generation-v,568,False,False,trubbish,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/568.png,['poison']
+0.36,Spritzee,generation-vi,682,False,False,spritzee,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/682.png,['fairy']
+0.36,Gothita,generation-v,574,False,False,gothita,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png,['psychic']
+0.35,Ekans,generation-i,23,False,False,ekans,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/23.png,['poison']
+0.35,Stantler,generation-ii,234,False,False,stantler,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/234.png,['normal']
+0.35,Lileep,generation-iii,345,False,False,lileep,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/345.png,"['rock', 'grass']"
+0.35,Aurorus,generation-vi,699,False,False,aurorus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/699.png,"['rock', 'ice']"
+0.35,Sprigatito,generation-ix,906,False,False,sprigatito,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png,['grass']
+0.35,Seedot,generation-iii,273,False,False,seedot,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png,['grass']
+0.35,Teddiursa,generation-ii,216,False,False,teddiursa,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/216.png,['normal']
+0.35,Yanma,generation-ii,193,False,False,yanma,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png,"['bug', 'flying']"
+0.34,Solgaleo,generation-vii,791,True,False,solgaleo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/791.png,"['psychic', 'steel']"
+0.34,Shuppet,generation-iii,353,False,False,shuppet,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/353.png,['ghost']
+0.34,Wynaut,generation-iii,360,False,False,wynaut,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/360.png,['psychic']
+0.33,Probopass,generation-iv,476,False,False,probopass,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/476.png,"['rock', 'steel']"
+0.33,Lanturn,generation-ii,171,False,False,lanturn,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/171.png,"['water', 'electric']"
+0.33,Charjabug,generation-vii,737,False,False,charjabug,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/737.png,"['bug', 'electric']"
+0.33,Metang,generation-iii,375,False,False,metang,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png,"['steel', 'psychic']"
+0.33,Escavalier,generation-v,589,False,False,escavalier,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png,"['bug', 'steel']"
+0.33,Doublade,generation-vi,680,False,False,doublade,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png,"['steel', 'ghost']"
+0.32,Patrat,generation-v,504,False,False,patrat,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png,['normal']
+0.32,Lunatone,generation-iii,337,False,False,lunatone,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/337.png,"['rock', 'psychic']"
+0.32,Numel,generation-iii,322,False,False,numel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/322.png,"['fire', 'ground']"
+0.32,Makuhita,generation-iii,296,False,False,makuhita,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/296.png,['fighting']
+0.32,Cosmog,generation-vii,789,True,False,cosmog,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png,['psychic']
+0.32,Camerupt,generation-iii,323,False,False,camerupt,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/323.png,"['fire', 'ground']"
+0.32,Yanmega,generation-iv,469,False,False,yanmega,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/469.png,"['bug', 'flying']"
+0.32,Kingler,generation-i,99,False,False,kingler,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png,['water']
+0.31,Sewaddle,generation-v,540,False,False,sewaddle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/540.png,"['bug', 'grass']"
+0.31,Whiscash,generation-iii,340,False,False,whiscash,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/340.png,"['water', 'ground']"
+0.31,Ogerpon,generation-ix,1017,True,False,ogerpon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1017.png,['grass']
+0.31,Linoone,generation-iii,264,False,False,linoone,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/264.png,['normal']
+0.31,Marshtomp,generation-iii,259,False,False,marshtomp,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/259.png,"['water', 'ground']"
+0.31,Scatterbug,generation-vi,664,False,False,scatterbug,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png,['bug']
+0.31,Salazzle,generation-vii,758,False,False,salazzle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/758.png,"['poison', 'fire']"
+0.31,Tinkaton,generation-ix,959,False,False,tinkaton,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/959.png,"['fairy', 'steel']"
+0.3,Frillish,generation-v,592,False,False,frillish-male,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png,"['water', 'ghost']"
+0.3,Jellicent,generation-v,593,False,False,jellicent-male,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png,"['water', 'ghost']"
+0.3,Cinccino,generation-v,573,False,False,cinccino,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/573.png,['normal']
+0.3,Skeledirge,generation-ix,911,False,False,skeledirge,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/911.png,"['fire', 'ghost']"
+0.3,Staravia,generation-iv,397,False,False,staravia,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/397.png,"['normal', 'flying']"
+0.3,Mandibuzz,generation-v,630,False,False,mandibuzz,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/630.png,"['dark', 'flying']"
+0.3,Meditite,generation-iii,307,False,False,meditite,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/307.png,"['fighting', 'psychic']"
+0.3,Vullaby,generation-v,629,False,False,vullaby,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/629.png,"['dark', 'flying']"
+0.3,Terapagos,generation-ix,1024,True,False,terapagos,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png,['normal']
+0.3,Cinderace,generation-viii,815,False,False,cinderace,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/815.png,['fire']
+0.3,Vanillite,generation-v,582,False,False,vanillite,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/582.png,['ice']
+0.29,Delibird,generation-ii,225,False,False,delibird,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png,"['ice', 'flying']"
+0.29,Fuecoco,generation-ix,909,False,False,fuecoco,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png,['fire']
+0.29,Tirtouga,generation-v,564,False,False,tirtouga,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/564.png,"['water', 'rock']"
+0.29,Alcremie,generation-viii,869,False,False,alcremie,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/869.png,['fairy']
+0.29,Grookey,generation-viii,810,False,False,grookey,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/810.png,['grass']
+0.29,Blitzle,generation-v,522,False,False,blitzle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/522.png,['electric']
+0.29,Spinda,generation-iii,327,False,False,spinda,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/327.png,['normal']
+0.29,Skrelp,generation-vi,690,False,False,skrelp,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/690.png,"['poison', 'water']"
+0.29,Hippopotas,generation-iv,449,False,False,hippopotas,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/449.png,['ground']
+0.29,Sobble,generation-viii,816,False,False,sobble,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/816.png,['water']
+0.29,Nidorina,generation-i,30,False,False,nidorina,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png,['poison']
+0.29,Grimmsnarl,generation-viii,861,False,False,grimmsnarl,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/861.png,"['dark', 'fairy']"
+0.29,Cubchoo,generation-v,613,False,False,cubchoo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/613.png,['ice']
+0.28,Combusken,generation-iii,256,False,False,combusken,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png,"['fire', 'fighting']"
+0.28,Fearow,generation-i,22,False,False,fearow,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png,"['normal', 'flying']"
+0.28,Magby,generation-ii,240,False,False,magby,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/240.png,['fire']
+0.28,Vespiquen,generation-iv,416,False,False,vespiquen,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/416.png,"['bug', 'flying']"
+0.28,Tropius,generation-iii,357,False,False,tropius,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/357.png,"['grass', 'flying']"
+0.28,Incineroar,generation-vii,727,False,False,incineroar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/727.png,"['fire', 'dark']"
+0.28,Vibrava,generation-iii,329,False,False,vibrava,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/329.png,"['ground', 'dragon']"
+0.28,Bonsly,generation-iv,438,False,False,bonsly,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/438.png,['rock']
+0.27,Applin,generation-viii,840,False,False,applin,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/840.png,"['grass', 'dragon']"
+0.27,Gimmighoul,generation-ix,999,False,False,gimmighoul,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/999.png,['ghost']
+0.27,Monferno,generation-iv,391,False,False,monferno,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/391.png,"['fire', 'fighting']"
+0.27,Wailmer,generation-iii,320,False,False,wailmer,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/320.png,['water']
+0.27,Chinchou,generation-ii,170,False,False,chinchou,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/170.png,"['water', 'electric']"
+0.27,Drampa,generation-vii,780,False,False,drampa,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/780.png,"['normal', 'dragon']"
+0.26,Skuntank,generation-iv,435,False,False,skuntank,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/435.png,"['poison', 'dark']"
+0.26,Gulpin,generation-iii,316,False,False,gulpin,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png,['poison']
+0.26,Ursaluna,generation-viii,901,False,False,ursaluna,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/901.png,"['ground', 'normal']"
+0.26,Yamper,generation-viii,835,False,False,yamper,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/835.png,['electric']
+0.26,Dreepy,generation-viii,885,False,False,dreepy,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/885.png,"['dragon', 'ghost']"
+0.25,Mime Jr.,generation-iv,439,False,False,mime-jr,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png,"['psychic', 'fairy']"
+0.25,Tsareena,generation-vii,763,False,False,tsareena,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png,['grass']
+0.25,Corphish,generation-iii,341,False,False,corphish,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png,['water']
+0.25,Skiddo,generation-vi,672,False,False,skiddo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/672.png,['grass']
+0.25,Primarina,generation-vii,730,False,False,primarina,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/730.png,"['water', 'fairy']"
+0.25,Barboach,generation-iii,339,False,False,barboach,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/339.png,"['water', 'ground']"
+0.25,Xatu,generation-ii,178,False,False,xatu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png,"['psychic', 'flying']"
+0.25,Annihilape,generation-ix,979,False,False,annihilape,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/979.png,"['fighting', 'ghost']"
+0.24,Shelmet,generation-v,616,False,False,shelmet,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/616.png,['bug']
+0.24,Zweilous,generation-v,634,False,False,zweilous,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/634.png,"['dark', 'dragon']"
+0.24,Guzzlord,generation-vii,799,False,False,guzzlord,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/799.png,"['dark', 'dragon']"
+0.24,Whismur,generation-iii,293,False,False,whismur,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png,['normal']
+0.24,Popplio,generation-vii,728,False,False,popplio,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/728.png,['water']
+0.23,Ducklett,generation-v,580,False,False,ducklett,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/580.png,"['water', 'flying']"
+0.23,Bunnelby,generation-vi,659,False,False,bunnelby,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/659.png,['normal']
+0.23,Wooloo,generation-viii,831,False,False,wooloo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/831.png,['normal']
+0.23,Relicanth,generation-iii,369,False,False,relicanth,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/369.png,"['water', 'rock']"
+0.23,Clauncher,generation-vi,692,False,False,clauncher,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/692.png,['water']
+0.23,Liepard,generation-v,510,False,False,liepard,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/510.png,['dark']
+0.23,Octillery,generation-ii,224,False,False,octillery,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/224.png,['water']
+0.23,Urshifu,generation-viii,892,True,False,urshifu-single-strike,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/892.png,"['fighting', 'dark']"
+0.23,Heliolisk,generation-vi,695,False,False,heliolisk,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png,"['electric', 'normal']"
+0.23,Toxapex,generation-vii,748,False,False,toxapex,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/748.png,"['poison', 'water']"
+0.23,Stunky,generation-iv,434,False,False,stunky,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/434.png,"['poison', 'dark']"
+0.23,Walrein,generation-iii,365,False,False,walrein,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/365.png,"['ice', 'water']"
+0.23,Minun,generation-iii,312,False,False,minun,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/312.png,['electric']
+0.23,Toxel,generation-viii,848,False,False,toxel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/848.png,"['electric', 'poison']"
+0.22,Plusle,generation-iii,311,False,False,plusle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/311.png,['electric']
+0.22,Bastiodon,generation-iv,411,False,False,bastiodon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/411.png,"['rock', 'steel']"
+0.22,Tatsugiri,generation-ix,978,False,False,tatsugiri-curly,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/978.png,"['dragon', 'water']"
+0.22,Lombre,generation-iii,271,False,False,lombre,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/271.png,"['water', 'grass']"
+0.22,Mienfoo,generation-v,619,False,False,mienfoo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/619.png,['fighting']
+0.22,Cryogonal,generation-v,615,False,False,cryogonal,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/615.png,['ice']
+0.22,Azurill,generation-iii,298,False,False,azurill,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/298.png,"['normal', 'fairy']"
+0.22,Finneon,generation-iv,456,False,False,finneon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/456.png,['water']
+0.21,Charcadet,generation-ix,935,False,False,charcadet,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/935.png,['fire']
+0.21,Buzzwole,generation-vii,794,False,False,buzzwole,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/794.png,"['bug', 'fighting']"
+0.21,Maractus,generation-v,556,False,False,maractus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/556.png,['grass']
+0.21,Muk,generation-i,89,False,False,muk,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/89.png,['poison']
+0.21,Regidrago,generation-viii,895,True,False,regidrago,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png,['dragon']
+0.21,Toxtricity,generation-viii,849,False,False,toxtricity-amped,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/849.png,"['electric', 'poison']"
+0.21,Salandit,generation-vii,757,False,False,salandit,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/757.png,"['poison', 'fire']"
+0.21,Calyrex,generation-viii,898,True,False,calyrex,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/898.png,"['psychic', 'grass']"
+0.21,Floatzel,generation-iv,419,False,False,floatzel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/419.png,['water']
+0.21,Kecleon,generation-iii,352,False,False,kecleon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/352.png,['normal']
+0.2,Oricorio,generation-vii,741,False,False,oricorio-baile,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/741.png,"['fire', 'flying']"
+0.2,Kartana,generation-vii,798,False,False,kartana,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/798.png,"['grass', 'steel']"
+0.2,Lampent,generation-v,608,False,False,lampent,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/608.png,"['ghost', 'fire']"
+0.2,Dodrio,generation-i,85,False,False,dodrio,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/85.png,"['normal', 'flying']"
+0.2,Pheromosa,generation-vii,795,False,False,pheromosa,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/795.png,"['bug', 'fighting']"
+0.2,Qwilfish,generation-ii,211,False,False,qwilfish,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/211.png,"['water', 'poison']"
+0.2,Roaring Moon,generation-ix,1005,False,False,roaring-moon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1005.png,"['dragon', 'dark']"
+0.2,Wailord,generation-iii,321,False,False,wailord,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/321.png,['water']
+0.2,Igglybuff,generation-ii,174,False,False,igglybuff,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/174.png,"['normal', 'fairy']"
+0.2,Gogoat,generation-vi,673,False,False,gogoat,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png,['grass']
+0.19,Quaxly,generation-ix,912,False,False,quaxly,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/912.png,['water']
+0.19,Fletchinder,generation-vi,662,False,False,fletchinder,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/662.png,"['fire', 'flying']"
+0.19,Panpour,generation-v,515,False,False,panpour,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/515.png,['water']
+0.19,Gourgeist,generation-vi,711,False,False,gourgeist-average,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/711.png,"['ghost', 'grass']"
+0.19,Chimecho,generation-iii,358,False,False,chimecho,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/358.png,['psychic']
+0.19,Kingambit,generation-ix,983,False,False,kingambit,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/983.png,"['dark', 'steel']"
+0.19,Jumpluff,generation-ii,189,False,False,jumpluff,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/189.png,"['grass', 'flying']"
+0.19,Bayleef,generation-ii,153,False,False,bayleef,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png,['grass']
+0.19,Type: Null,generation-vii,772,True,False,type-null,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/772.png,['normal']
+0.19,Drednaw,generation-viii,834,False,False,drednaw,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/834.png,"['water', 'rock']"
+0.19,Elgyem,generation-v,605,False,False,elgyem,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/605.png,['psychic']
+0.18,Armaldo,generation-iii,348,False,False,armaldo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png,"['rock', 'bug']"
+0.18,Granbull,generation-ii,210,False,False,granbull,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/210.png,['fairy']
+0.18,Morpeko,generation-viii,877,False,False,morpeko-full-belly,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/877.png,"['electric', 'dark']"
+0.18,Dwebble,generation-v,557,False,False,dwebble,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/557.png,"['bug', 'rock']"
+0.18,Swellow,generation-iii,277,False,False,swellow,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/277.png,"['normal', 'flying']"
+0.18,Frogadier,generation-vi,657,False,False,frogadier,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/657.png,['water']
+0.18,Dracovish,generation-viii,882,False,False,dracovish,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/882.png,"['water', 'dragon']"
+0.17,Sirfetchâ€™d,generation-viii,865,False,False,sirfetchd,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/865.png,['fighting']
+0.17,Parasect,generation-i,47,False,False,parasect,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png,"['bug', 'grass']"
+0.17,Scorbunny,generation-viii,813,False,False,scorbunny,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png,['fire']
+0.17,Diggersby,generation-vi,660,False,False,diggersby,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/660.png,"['normal', 'ground']"
+0.17,Zarude,generation-viii,893,False,True,zarude,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/893.png,"['dark', 'grass']"
+0.17,Sneasler,generation-viii,903,False,False,sneasler,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/903.png,"['fighting', 'poison']"
+0.17,Poipole,generation-vii,803,False,False,poipole,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/803.png,['poison']
+0.17,Heatmor,generation-v,631,False,False,heatmor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/631.png,['fire']
+0.17,Foongus,generation-v,590,False,False,foongus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/590.png,"['grass', 'poison']"
+0.17,Chien-Pao,generation-ix,1002,True,False,chien-pao,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1002.png,"['dark', 'ice']"
+0.16,Lumineon,generation-iv,457,False,False,lumineon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/457.png,['water']
+0.16,Clodsire,generation-ix,980,False,False,clodsire,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/980.png,"['poison', 'ground']"
+0.16,Spoink,generation-iii,325,False,False,spoink,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/325.png,['psychic']
+0.16,Kommo-o,generation-vii,784,False,False,kommo-o,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/784.png,"['dragon', 'fighting']"
+0.16,Krokorok,generation-v,552,False,False,krokorok,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/552.png,"['ground', 'dark']"
+0.16,Crawdaunt,generation-iii,342,False,False,crawdaunt,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/342.png,"['water', 'dark']"
+0.16,Dewott,generation-v,502,False,False,dewott,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/502.png,['water']
+0.16,Bergmite,generation-vi,712,False,False,bergmite,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/712.png,['ice']
+0.16,Sandygast,generation-vii,769,False,False,sandygast,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/769.png,"['ghost', 'ground']"
+0.16,Spinarak,generation-ii,167,False,False,spinarak,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png,"['bug', 'poison']"
+0.16,Crustle,generation-v,558,False,False,crustle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/558.png,"['bug', 'rock']"
+0.15,Beartic,generation-v,614,False,False,beartic,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png,['ice']
+0.15,Baltoy,generation-iii,343,False,False,baltoy,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/343.png,"['ground', 'psychic']"
+0.15,Bibarel,generation-iv,400,False,False,bibarel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/400.png,"['normal', 'water']"
+0.15,Carvanha,generation-iii,318,False,False,carvanha,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/318.png,"['water', 'dark']"
+0.15,Gurdurr,generation-v,533,False,False,gurdurr,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/533.png,['fighting']
+0.15,Kubfu,generation-viii,891,True,False,kubfu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png,['fighting']
+0.15,Baxcalibur,generation-ix,998,False,False,baxcalibur,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png,"['dragon', 'ice']"
+0.15,Magcargo,generation-ii,219,False,False,magcargo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/219.png,"['fire', 'rock']"
+0.15,Tangrowth,generation-iv,465,False,False,tangrowth,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/465.png,['grass']
+0.15,Palafin,generation-ix,964,False,False,palafin-zero,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/964.png,['water']
+0.15,Maushold,generation-ix,925,False,False,maushold-family-of-four,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/925.png,['normal']
+0.15,Iron Valiant,generation-ix,1006,False,False,iron-valiant,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1006.png,"['fairy', 'fighting']"
+0.15,Slurpuff,generation-vi,685,False,False,slurpuff,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/685.png,['fairy']
+0.15,Sinistea,generation-viii,854,False,False,sinistea,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/854.png,['ghost']
+0.15,Basculegion,generation-viii,902,False,False,basculegion-male,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/902.png,"['water', 'ghost']"
+0.14,Rillaboom,generation-viii,812,False,False,rillaboom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png,['grass']
+0.14,Enamorus,generation-viii,905,True,False,enamorus-incarnate,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/905.png,"['fairy', 'flying']"
+0.14,Ambipom,generation-iv,424,False,False,ambipom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/424.png,['normal']
+0.14,Leavanny,generation-v,542,False,False,leavanny,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/542.png,"['bug', 'grass']"
+0.14,Minior,generation-vii,774,False,False,minior-red-meteor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/774.png,"['rock', 'flying']"
+0.14,Inteleon,generation-viii,818,False,False,inteleon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/818.png,['water']
+0.14,Rookidee,generation-viii,821,False,False,rookidee,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/821.png,['flying']
+0.14,Clawitzer,generation-vi,693,False,False,clawitzer,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/693.png,['water']
+0.14,Loudred,generation-iii,294,False,False,loudred,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/294.png,['normal']
+0.14,Bellibolt,generation-ix,939,False,False,bellibolt,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/939.png,['electric']
+0.14,Golisopod,generation-vii,768,False,False,golisopod,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/768.png,"['bug', 'water']"
+0.14,Lurantis,generation-vii,754,False,False,lurantis,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/754.png,['grass']
+0.14,Palpitoad,generation-v,536,False,False,palpitoad,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/536.png,"['water', 'ground']"
+0.14,Venonat,generation-i,48,False,False,venonat,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png,"['bug', 'poison']"
+0.14,Fraxure,generation-v,611,False,False,fraxure,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/611.png,['dragon']
+0.14,Mantyke,generation-iv,458,False,False,mantyke,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/458.png,"['water', 'flying']"
+0.13,Silvally,generation-vii,773,True,False,silvally,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/773.png,['normal']
+0.13,Meltan,generation-vii,808,False,True,meltan,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/808.png,['steel']
+0.13,Yungoos,generation-vii,734,False,False,yungoos,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/734.png,['normal']
+0.13,Stoutland,generation-v,508,False,False,stoutland,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/508.png,['normal']
+0.13,Nihilego,generation-vii,793,False,False,nihilego,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/793.png,"['rock', 'poison']"
+0.13,Snom,generation-viii,872,False,False,snom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/872.png,"['ice', 'bug']"
+0.13,Obstagoon,generation-viii,862,False,False,obstagoon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/862.png,"['dark', 'normal']"
+0.13,Hatterene,generation-viii,858,False,False,hatterene,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/858.png,"['psychic', 'fairy']"
+0.13,Ledyba,generation-ii,165,False,False,ledyba,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png,"['bug', 'flying']"
+0.13,Remoraid,generation-ii,223,False,False,remoraid,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/223.png,['water']
+0.13,Tapu Koko,generation-vii,785,True,False,tapu-koko,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/785.png,"['electric', 'fairy']"
+0.13,Pecharunt,generation-ix,1025,False,True,pecharunt,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1025.png,"['poison', 'ghost']"
+0.12,Zebstrika,generation-v,523,False,False,zebstrika,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/523.png,['electric']
+0.12,Mareanie,generation-vii,747,False,False,mareanie,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/747.png,"['poison', 'water']"
+0.12,Pikipek,generation-vii,731,False,False,pikipek,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png,"['normal', 'flying']"
+0.12,Turtonator,generation-vii,776,False,False,turtonator,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png,"['fire', 'dragon']"
+0.12,Glimmora,generation-ix,970,False,False,glimmora,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/970.png,"['rock', 'poison']"
+0.12,Wormadam,generation-iv,413,False,False,wormadam-plant,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/413.png,"['bug', 'grass']"
+0.12,Blacephalon,generation-vii,806,False,False,blacephalon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png,"['fire', 'ghost']"
+0.12,Cascoon,generation-iii,268,False,False,cascoon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/268.png,['bug']
+0.12,Alomomola,generation-v,594,False,False,alomomola,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/594.png,['water']
+0.12,Regieleki,generation-viii,894,True,False,regieleki,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/894.png,['electric']
+0.12,Pignite,generation-v,499,False,False,pignite,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png,"['fire', 'fighting']"
+0.12,Frigibax,generation-ix,996,False,False,frigibax,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/996.png,"['dragon', 'ice']"
+0.12,Pawmot,generation-ix,923,False,False,pawmot,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/923.png,"['electric', 'fighting']"
+0.12,Cyclizar,generation-ix,967,False,False,cyclizar,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/967.png,"['dragon', 'normal']"
+0.12,Naganadel,generation-vii,804,False,False,naganadel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/804.png,"['poison', 'dragon']"
+0.12,Pawmo,generation-ix,922,False,False,pawmo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/922.png,"['electric', 'fighting']"
+0.12,Sawsbuck,generation-v,586,False,False,sawsbuck,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/586.png,"['normal', 'grass']"
+0.12,Vanilluxe,generation-v,584,False,False,vanilluxe,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/584.png,['ice']
+0.12,Barbaracle,generation-vi,689,False,False,barbaracle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/689.png,"['rock', 'water']"
+0.12,Kleavor,generation-viii,900,False,False,kleavor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/900.png,"['bug', 'rock']"
+0.12,Binacle,generation-vi,688,False,False,binacle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png,"['rock', 'water']"
+0.11,Ninjask,generation-iii,291,False,False,ninjask,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png,"['bug', 'flying']"
+0.11,Quaquaval,generation-ix,914,False,False,quaquaval,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/914.png,"['water', 'fighting']"
+0.11,Flutter Mane,generation-ix,987,False,False,flutter-mane,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/987.png,"['ghost', 'fairy']"
+0.11,Unfezant,generation-v,521,False,False,unfezant,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/521.png,"['normal', 'flying']"
+0.11,Great Tusk,generation-ix,984,False,False,great-tusk,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png,"['ground', 'fighting']"
+0.11,Kricketune,generation-iv,402,False,False,kricketune,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png,['bug']
+0.11,Armarouge,generation-ix,936,False,False,armarouge,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png,"['fire', 'psychic']"
+0.11,Indeedee,generation-viii,876,False,False,indeedee-male,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/876.png,"['psychic', 'normal']"
+0.11,Klinklang,generation-v,601,False,False,klinklang,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/601.png,['steel']
+0.11,Cosmoem,generation-vii,790,True,False,cosmoem,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/790.png,['psychic']
+0.11,Vigoroth,generation-iii,288,False,False,vigoroth,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/288.png,['normal']
+0.1,Hydrapple,generation-ix,1019,False,False,hydrapple,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png,"['grass', 'dragon']"
+0.1,Passimian,generation-vii,766,False,False,passimian,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/766.png,['fighting']
+0.1,Stufful,generation-vii,759,False,False,stufful,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/759.png,"['normal', 'fighting']"
+0.1,Raging Bolt,generation-ix,1021,False,False,raging-bolt,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1021.png,"['electric', 'dragon']"
+0.1,Cacturne,generation-iii,332,False,False,cacturne,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/332.png,"['grass', 'dark']"
+0.1,Accelgor,generation-v,617,False,False,accelgor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png,['bug']
+0.1,Aromatisse,generation-vi,683,False,False,aromatisse,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/683.png,['fairy']
+0.1,Eiscue,generation-viii,875,False,False,eiscue-ice,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/875.png,['ice']
+0.1,Luvdisc,generation-iii,370,False,False,luvdisc,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/370.png,['water']
+0.1,Fidough,generation-ix,926,False,False,fidough,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/926.png,['fairy']
+0.1,Celesteela,generation-vii,797,False,False,celesteela,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/797.png,"['steel', 'flying']"
+0.09,Silcoon,generation-iii,266,False,False,silcoon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/266.png,['bug']
+0.09,Ariados,generation-ii,168,False,False,ariados,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png,"['bug', 'poison']"
+0.09,Smoliv,generation-ix,928,False,False,smoliv,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png,"['grass', 'normal']"
+0.09,Sunflora,generation-ii,192,False,False,sunflora,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/192.png,['grass']
+0.09,Garganacl,generation-ix,934,False,False,garganacl,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/934.png,['rock']
+0.09,Scovillain,generation-ix,952,False,False,scovillain,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/952.png,"['grass', 'fire']"
+0.09,Glameow,generation-iv,431,False,False,glameow,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/431.png,['normal']
+0.09,Iron Hands,generation-ix,992,False,False,iron-hands,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/992.png,"['fighting', 'electric']"
+0.09,Melmetal,generation-vii,809,False,True,melmetal,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/809.png,['steel']
+0.09,Hatenna,generation-viii,856,False,False,hatenna,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/856.png,['psychic']
+0.09,Okidogi,generation-ix,1014,True,False,okidogi,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1014.png,"['poison', 'fighting']"
+0.09,Cacnea,generation-iii,331,False,False,cacnea,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/331.png,['grass']
+0.09,Scream Tail,generation-ix,985,False,False,scream-tail,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/985.png,"['fairy', 'psychic']"
+0.09,Togedemaru,generation-vii,777,False,False,togedemaru,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/777.png,"['electric', 'steel']"
+0.09,Fezandipiti,generation-ix,1016,True,False,fezandipiti,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1016.png,"['poison', 'fairy']"
+0.08,Servine,generation-v,496,False,False,servine,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png,['grass']
+0.08,Milcery,generation-viii,868,False,False,milcery,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png,['fairy']
+0.08,Bouffalant,generation-v,626,False,False,bouffalant,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/626.png,['normal']
+0.08,Lickilicky,generation-iv,463,False,False,lickilicky,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/463.png,['normal']
+0.08,Musharna,generation-v,518,False,False,musharna,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/518.png,['psychic']
+0.08,Jangmo-o,generation-vii,782,False,False,jangmo-o,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/782.png,['dragon']
+0.08,Farigiraf,generation-ix,981,False,False,farigiraf,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/981.png,"['normal', 'psychic']"
+0.08,Comfey,generation-vii,764,False,False,comfey,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/764.png,['fairy']
+0.08,Pincurchin,generation-viii,871,False,False,pincurchin,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/871.png,['electric']
+0.08,Polteageist,generation-viii,855,False,False,polteageist,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/855.png,['ghost']
+0.08,Smoochum,generation-ii,238,False,False,smoochum,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/238.png,"['ice', 'psychic']"
+0.08,Walking Wake,generation-ix,1009,False,False,walking-wake,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1009.png,"['water', 'dragon']"
+0.08,Wishiwashi,generation-vii,746,False,False,wishiwashi-solo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/746.png,['water']
+0.08,Gholdengo,generation-ix,1000,False,False,gholdengo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png,"['steel', 'ghost']"
+0.08,Dhelmise,generation-vii,781,False,False,dhelmise,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/781.png,"['ghost', 'grass']"
+0.08,Dipplin,generation-ix,1011,False,False,dipplin,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1011.png,"['grass', 'dragon']"
+0.08,Toedscruel,generation-ix,949,False,False,toedscruel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/949.png,"['ground', 'grass']"
+0.07,Greedent,generation-viii,820,False,False,greedent,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/820.png,['normal']
+0.07,Croconaw,generation-ii,159,False,False,croconaw,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/159.png,['water']
+0.07,Grotle,generation-iv,388,False,False,grotle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/388.png,['grass']
+0.07,Bounsweet,generation-vii,761,False,False,bounsweet,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/761.png,['grass']
+0.07,Finizen,generation-ix,963,False,False,finizen,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png,['water']
+0.07,Fomantis,generation-vii,753,False,False,fomantis,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/753.png,['grass']
+0.07,Revavroom,generation-ix,966,False,False,revavroom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/966.png,"['steel', 'poison']"
+0.07,Swalot,generation-iii,317,False,False,swalot,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/317.png,['poison']
+0.07,Gothorita,generation-v,575,False,False,gothorita,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/575.png,['psychic']
+0.07,Dondozo,generation-ix,977,False,False,dondozo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/977.png,['water']
+0.07,Tandemaus,generation-ix,924,False,False,tandemaus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png,['normal']
+0.07,Crabrawler,generation-vii,739,False,False,crabrawler,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/739.png,['fighting']
+0.07,Dudunsparce,generation-ix,982,False,False,dudunsparce-two-segment,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/982.png,['normal']
+0.07,Ribombee,generation-vii,743,False,False,ribombee,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/743.png,"['bug', 'fairy']"
+0.07,Pawmi,generation-ix,921,False,False,pawmi,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/921.png,['electric']
+0.07,Paras,generation-i,46,False,False,paras,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png,"['bug', 'grass']"
+0.07,Prinplup,generation-iv,394,False,False,prinplup,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/394.png,['water']
+0.07,Impidimp,generation-viii,859,False,False,impidimp,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/859.png,"['dark', 'fairy']"
+0.07,Masquerain,generation-iii,284,False,False,masquerain,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/284.png,"['bug', 'flying']"
+0.07,Dustox,generation-iii,269,False,False,dustox,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png,"['bug', 'poison']"
+0.06,Centiskorch,generation-viii,851,False,False,centiskorch,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/851.png,"['fire', 'bug']"
+0.06,Swadloon,generation-v,541,False,False,swadloon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/541.png,"['bug', 'grass']"
+0.06,Kricketot,generation-iv,401,False,False,kricketot,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png,['bug']
+0.06,Drakloak,generation-viii,886,False,False,drakloak,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/886.png,"['dragon', 'ghost']"
+0.06,Gouging Fire,generation-ix,1020,False,False,gouging-fire,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1020.png,"['fire', 'dragon']"
+0.06,Sawk,generation-v,539,False,False,sawk,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png,['fighting']
+0.06,Durant,generation-v,632,False,False,durant,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/632.png,"['bug', 'steel']"
+0.06,Eelektrik,generation-v,603,False,False,eelektrik,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/603.png,['electric']
+0.06,Tapu Lele,generation-vii,786,True,False,tapu-lele,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/786.png,"['psychic', 'fairy']"
+0.06,Carracosta,generation-v,565,False,False,carracosta,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png,"['water', 'rock']"
+0.06,Iron Leaves,generation-ix,1010,False,False,iron-leaves,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1010.png,"['grass', 'psychic']"
+0.06,Wiglett,generation-ix,960,False,False,wiglett,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png,['water']
+0.06,Herdier,generation-v,507,False,False,herdier,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/507.png,['normal']
+0.06,Munkidori,generation-ix,1015,True,False,munkidori,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1015.png,"['poison', 'psychic']"
+0.06,Purugly,generation-iv,432,False,False,purugly,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/432.png,['normal']
+0.06,Shellos,generation-iv,422,False,False,shellos,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/422.png,['water']
+0.06,Stakataka,generation-vii,805,False,False,stakataka,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/805.png,"['rock', 'steel']"
+0.05,Grumpig,generation-iii,326,False,False,grumpig,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png,['psychic']
+0.05,Sealeo,generation-iii,364,False,False,sealeo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/364.png,"['ice', 'water']"
+0.05,Flapple,generation-viii,841,False,False,flapple,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/841.png,"['grass', 'dragon']"
+0.05,Vanillish,generation-v,583,False,False,vanillish,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/583.png,['ice']
+0.05,Archaludon,generation-ix,1018,False,False,archaludon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1018.png,"['steel', 'dragon']"
+0.05,Electrode,generation-i,101,False,False,electrode,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png,['electric']
+0.05,Whirlipede,generation-v,544,False,False,whirlipede,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/544.png,"['bug', 'poison']"
+0.05,Tapu Fini,generation-vii,788,True,False,tapu-fini,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png,"['water', 'fairy']"
+0.05,Cramorant,generation-viii,845,False,False,cramorant,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png,"['flying', 'water']"
+0.05,Oranguru,generation-vii,765,False,False,oranguru,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/765.png,"['normal', 'psychic']"
+0.05,Palossand,generation-vii,770,False,False,palossand,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/770.png,"['ghost', 'ground']"
+0.05,Wimpod,generation-vii,767,False,False,wimpod,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/767.png,"['bug', 'water']"
+0.05,Snubbull,generation-ii,209,False,False,snubbull,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png,['fairy']
+0.05,Iron Thorns,generation-ix,995,False,False,iron-thorns,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/995.png,"['rock', 'electric']"
+0.05,Iron Treads,generation-ix,990,False,False,iron-treads,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/990.png,"['ground', 'steel']"
+0.05,Mudbray,generation-vii,749,False,False,mudbray,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png,['ground']
+0.05,Mudsdale,generation-vii,750,False,False,mudsdale,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/750.png,['ground']
+0.05,Raboot,generation-viii,814,False,False,raboot,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/814.png,['fire']
+0.05,Spewpa,generation-vi,665,False,False,spewpa,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/665.png,['bug']
+0.05,Swanna,generation-v,581,False,False,swanna,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/581.png,"['water', 'flying']"
+0.05,Swoobat,generation-v,528,False,False,swoobat,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/528.png,"['psychic', 'flying']"
+0.05,Steenee,generation-vii,762,False,False,steenee,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/762.png,['grass']
+0.04,Seel,generation-i,86,False,False,seel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/86.png,['water']
+0.04,Shroodle,generation-ix,944,False,False,shroodle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/944.png,"['poison', 'normal']"
+0.04,Cursola,generation-viii,864,False,False,cursola,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/864.png,['ghost']
+0.04,Sinistcha,generation-ix,1013,False,False,sinistcha,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1013.png,"['grass', 'ghost']"
+0.04,Cutiefly,generation-vii,742,False,False,cutiefly,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/742.png,"['bug', 'fairy']"
+0.04,Illumise,generation-iii,314,False,False,illumise,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/314.png,['bug']
+0.04,Bruxish,generation-vii,779,False,False,bruxish,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/779.png,"['water', 'psychic']"
+0.04,Carnivine,generation-iv,455,False,False,carnivine,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png,['grass']
+0.04,Ledian,generation-ii,166,False,False,ledian,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/166.png,"['bug', 'flying']"
+0.04,Nickit,generation-viii,827,False,False,nickit,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/827.png,['dark']
+0.04,Wo-Chien,generation-ix,1001,True,False,wo-chien,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png,"['dark', 'grass']"
+0.04,Tinkatink,generation-ix,957,False,False,tinkatink,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/957.png,"['fairy', 'steel']"
+0.04,Crabominable,generation-vii,740,False,False,crabominable,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png,"['fighting', 'ice']"
+0.04,Skiploom,generation-ii,188,False,False,skiploom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/188.png,"['grass', 'flying']"
+0.04,Appletun,generation-viii,842,False,False,appletun,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/842.png,"['grass', 'dragon']"
+0.04,Dachsbun,generation-ix,927,False,False,dachsbun,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/927.png,['fairy']
+0.04,Iron Bundle,generation-ix,991,False,False,iron-bundle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/991.png,"['ice', 'water']"
+0.04,Lokix,generation-ix,920,False,False,lokix,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/920.png,"['bug', 'dark']"
+0.03,Duosion,generation-v,578,False,False,duosion,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png,['psychic']
+0.03,Morelull,generation-vii,755,False,False,morelull,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/755.png,"['grass', 'fairy']"
+0.03,Silicobra,generation-viii,843,False,False,silicobra,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/843.png,['ground']
+0.03,Lechonk,generation-ix,915,False,False,lechonk,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png,['normal']
+0.03,Toucannon,generation-vii,733,False,False,toucannon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/733.png,"['normal', 'flying']"
+0.03,Mothim,generation-iv,414,False,False,mothim,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/414.png,"['bug', 'flying']"
+0.03,Bombirdier,generation-ix,962,False,False,bombirdier,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png,"['flying', 'dark']"
+0.03,Beheeyem,generation-v,606,False,False,beheeyem,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/606.png,['psychic']
+0.03,Quilladin,generation-vi,651,False,False,quilladin,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/651.png,['grass']
+0.03,Exploud,generation-iii,295,False,False,exploud,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/295.png,['normal']
+0.03,Greavard,generation-ix,971,False,False,greavard,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/971.png,['ghost']
+0.03,Simisear,generation-v,514,False,False,simisear,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/514.png,['fire']
+0.03,Spectrier,generation-viii,897,True,False,spectrier,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/897.png,['ghost']
+0.03,Stonjourner,generation-viii,874,False,False,stonjourner,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/874.png,['rock']
+0.03,Varoom,generation-ix,965,False,False,varoom,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/965.png,"['steel', 'poison']"
+0.03,Veluza,generation-ix,976,False,False,veluza,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/976.png,"['water', 'psychic']"
+0.03,Xurkitree,generation-vii,796,False,False,xurkitree,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png,['electric']
+0.03,Clobbopus,generation-viii,852,False,False,clobbopus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/852.png,['fighting']
+0.03,Tapu Bulu,generation-vii,787,True,False,tapu-bulu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png,"['grass', 'fairy']"
+0.03,Wyrdeer,generation-viii,899,False,False,wyrdeer,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/899.png,"['normal', 'psychic']"
+0.03,Cetoddle,generation-ix,974,False,False,cetoddle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/974.png,['ice']
+0.03,Chi-Yu,generation-ix,1004,True,False,chi-yu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1004.png,"['dark', 'fire']"
+0.03,Frosmoth,generation-viii,873,False,False,frosmoth,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/873.png,"['ice', 'bug']"
+0.03,Pyukumuku,generation-vii,771,False,False,pyukumuku,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png,['water']
+0.03,Runerigus,generation-viii,867,False,False,runerigus,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png,"['ground', 'ghost']"
+0.03,Skwovet,generation-viii,819,False,False,skwovet,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/819.png,['normal']
+0.03,Throh,generation-v,538,False,False,throh,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/538.png,['fighting']
+0.03,Overqwil,generation-viii,904,False,False,overqwil,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png,"['dark', 'poison']"
+0.03,Watchog,generation-v,505,False,False,watchog,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png,['normal']
+0.02,Gossifleur,generation-viii,829,False,False,gossifleur,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/829.png,['grass']
+0.02,Gumshoos,generation-vii,735,False,False,gumshoos,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/735.png,['normal']
+0.02,Sandy Shocks,generation-ix,989,False,False,sandy-shocks,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/989.png,"['electric', 'ground']"
+0.02,Corvisquire,generation-viii,822,False,False,corvisquire,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/822.png,['flying']
+0.02,Delcatty,generation-iii,301,False,False,delcatty,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/301.png,['normal']
+0.02,Floragato,generation-ix,907,False,False,floragato,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png,['grass']
+0.02,Kilowattrel,generation-ix,941,False,False,kilowattrel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/941.png,"['electric', 'flying']"
+0.02,Poltchageist,generation-ix,1012,False,False,poltchageist,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1012.png,"['grass', 'ghost']"
+0.02,Ting-Lu,generation-ix,1003,True,False,ting-lu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1003.png,"['dark', 'ground']"
+0.02,Wattrel,generation-ix,940,False,False,wattrel,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/940.png,"['electric', 'flying']"
+0.02,Squawkabilly,generation-ix,931,False,False,squawkabilly-green-plumage,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/931.png,"['normal', 'flying']"
+0.02,Araquanid,generation-vii,752,False,False,araquanid,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png,"['water', 'bug']"
+0.02,Orthworm,generation-ix,968,False,False,orthworm,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/968.png,['steel']
+0.02,Klink,generation-v,599,False,False,klink,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/599.png,['steel']
+0.02,Nacli,generation-ix,932,False,False,nacli,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/932.png,['rock']
+0.02,Simisage,generation-v,512,False,False,simisage,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png,['grass']
+0.02,Coalossal,generation-viii,839,False,False,coalossal,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/839.png,"['rock', 'fire']"
+0.02,Mr. Rime,generation-viii,866,False,False,mr-rime,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/866.png,"['ice', 'psychic']"
+0.02,Nymble,generation-ix,919,False,False,nymble,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/919.png,['bug']
+0.02,Sizzlipede,generation-viii,850,False,False,sizzlipede,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/850.png,"['fire', 'bug']"
+0.02,Mabosstiff,generation-ix,943,False,False,mabosstiff,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png,['dark']
+0.02,Orbeetle,generation-viii,826,False,False,orbeetle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/826.png,"['bug', 'psychic']"
+0.02,Eldegoss,generation-viii,830,False,False,eldegoss,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/830.png,['grass']
+0.02,Capsakid,generation-ix,951,False,False,capsakid,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/951.png,['grass']
+0.02,Dracozolt,generation-viii,880,False,False,dracozolt,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/880.png,"['electric', 'dragon']"
+0.02,Flamigo,generation-ix,973,False,False,flamigo,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/973.png,"['flying', 'fighting']"
+0.02,Grafaiai,generation-ix,945,False,False,grafaiai,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/945.png,"['poison', 'normal']"
+0.02,Wugtrio,generation-ix,961,False,False,wugtrio,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/961.png,['water']
+0.02,Huntail,generation-iii,367,False,False,huntail,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/367.png,['water']
+0.02,Spidops,generation-ix,918,False,False,spidops,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/918.png,['bug']
+0.02,Houndstone,generation-ix,972,False,False,houndstone,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png,['ghost']
+0.02,Toedscool,generation-ix,948,False,False,toedscool,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png,"['ground', 'grass']"
+0.02,Boltund,generation-viii,836,False,False,boltund,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/836.png,['electric']
+0.02,Chewtle,generation-viii,833,False,False,chewtle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/833.png,['water']
+0.02,Espathra,generation-ix,956,False,False,espathra,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/956.png,['psychic']
+0.02,Komala,generation-vii,775,False,False,komala,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/775.png,['normal']
+0.02,Rolycoly,generation-viii,837,False,False,rolycoly,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/837.png,['rock']
+0.02,Arboliva,generation-ix,930,False,False,arboliva,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/930.png,"['grass', 'normal']"
+0.02,Dartrix,generation-vii,723,False,False,dartrix,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png,"['grass', 'flying']"
+0.02,Volbeat,generation-iii,313,False,False,volbeat,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/313.png,['bug']
+0.01,Blipbug,generation-viii,824,False,False,blipbug,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/824.png,['bug']
+0.01,Glastrier,generation-viii,896,True,False,glastrier,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/896.png,['ice']
+0.01,Perrserker,generation-viii,863,False,False,perrserker,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/863.png,['steel']
+0.01,Gorebyss,generation-iii,368,False,False,gorebyss,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png,['water']
+0.01,Cetitan,generation-ix,975,False,False,cetitan,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/975.png,['ice']
+0.01,Copperajah,generation-viii,879,False,False,copperajah,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/879.png,['steel']
+0.01,Glimmet,generation-ix,969,False,False,glimmet,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/969.png,"['rock', 'poison']"
+0.01,Tinkatuff,generation-ix,958,False,False,tinkatuff,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/958.png,"['fairy', 'steel']"
+0.01,Natu,generation-ii,177,False,False,natu,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/177.png,"['psychic', 'flying']"
+0.01,Cufant,generation-viii,878,False,False,cufant,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/878.png,['steel']
+0.01,Dewpider,generation-vii,751,False,False,dewpider,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/751.png,"['water', 'bug']"
+0.01,Tadbulb,generation-ix,938,False,False,tadbulb,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png,['electric']
+0.01,Sandaconda,generation-viii,844,False,False,sandaconda,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/844.png,['ground']
+0.01,Shiinotic,generation-vii,756,False,False,shiinotic,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/756.png,"['grass', 'fairy']"
+0.01,Iron Crown,generation-ix,1023,False,False,iron-crown,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1023.png,"['steel', 'psychic']"
+0.01,Simipour,generation-v,516,False,False,simipour,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png,['water']
+0.01,Brute Bonnet,generation-ix,986,False,False,brute-bonnet,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/986.png,"['grass', 'dark']"
+0.01,Klawf,generation-ix,950,False,False,klawf,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/950.png,['rock']
+0.01,Grapploct,generation-viii,853,False,False,grapploct,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/853.png,['fighting']
+0.01,Tarountula,generation-ix,917,False,False,tarountula,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/917.png,['bug']
+0.01,Arctibax,generation-ix,997,False,False,arctibax,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/997.png,"['dragon', 'ice']"
+0.01,Beautifly,generation-iii,267,False,False,beautifly,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/267.png,"['bug', 'flying']"
+0.0,Dottler,generation-viii,825,False,False,dottler,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/825.png,"['bug', 'psychic']"
+0.0,Rabsca,generation-ix,954,False,False,rabsca,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/954.png,"['bug', 'psychic']"
+0.0,Zeraora,generation-vii,807,False,True,zeraora,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/807.png,['electric']
+0.0,Rellor,generation-ix,953,False,False,rellor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/953.png,['bug']
+0.0,Dubwool,generation-viii,832,False,False,dubwool,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/832.png,['normal']
+0.0,Thwackey,generation-viii,811,False,False,thwackey,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png,['grass']
+0.0,Tranquill,generation-v,520,False,False,tranquill,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png,"['normal', 'flying']"
+0.0,Arctozolt,generation-viii,881,False,False,arctozolt,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/881.png,"['electric', 'ice']"
+0.0,Carkol,generation-viii,838,False,False,carkol,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png,"['rock', 'fire']"
+0.0,Crocalor,generation-ix,910,False,False,crocalor,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/910.png,['fire']
+0.0,Morgrem,generation-viii,860,False,False,morgrem,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/860.png,"['dark', 'fairy']"
+0.0,Torracat,generation-vii,726,False,False,torracat,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/726.png,['fire']
+0.0,Flittle,generation-ix,955,False,False,flittle,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png,['psychic']
+0.0,Oinkologne,generation-ix,916,False,False,oinkologne-male,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/916.png,['normal']
+0.0,Thievul,generation-viii,828,False,False,thievul,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/828.png,['dark']
+0.0,Arctovish,generation-viii,883,False,False,arctovish,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/883.png,"['water', 'ice']"
+0.0,Arrokuda,generation-viii,846,False,False,arrokuda,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/846.png,['water']
+0.0,Barraskewda,generation-viii,847,False,False,barraskewda,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/847.png,['water']
+0.0,Bewear,generation-vii,760,False,False,bewear,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png,"['normal', 'fighting']"
+0.0,Brambleghast,generation-ix,947,False,False,brambleghast,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/947.png,"['grass', 'ghost']"
+0.0,Bramblin,generation-ix,946,False,False,bramblin,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/946.png,"['grass', 'ghost']"
+0.0,Dolliv,generation-ix,929,False,False,dolliv,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/929.png,"['grass', 'normal']"
+0.0,Drizzile,generation-viii,817,False,False,drizzile,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/817.png,['water']
+0.0,Falinks,generation-viii,870,False,False,falinks,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/870.png,['fighting']
+0.0,Hakamo-o,generation-vii,783,False,False,hakamo-o,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/783.png,"['dragon', 'fighting']"
+0.0,Hattrem,generation-viii,857,False,False,hattrem,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/857.png,['psychic']
+0.0,Iron Boulder,generation-ix,1022,False,False,iron-boulder,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1022.png,"['rock', 'psychic']"
+0.0,Iron Jugulis,generation-ix,993,False,False,iron-jugulis,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/993.png,"['dark', 'flying']"
+0.0,Iron Moth,generation-ix,994,False,False,iron-moth,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/994.png,"['fire', 'poison']"
+0.0,Klang,generation-v,600,False,False,klang,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/600.png,['steel']
+0.0,Maschiff,generation-ix,942,False,False,maschiff,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png,['dark']
+0.0,Naclstack,generation-ix,933,False,False,naclstack,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/933.png,['rock']
+0.0,Quaxwell,generation-ix,913,False,False,quaxwell,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/913.png,['water']
+0.0,Shieldon,generation-iv,410,False,False,shieldon,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/410.png,"['rock', 'steel']"
+0.0,Slither Wing,generation-ix,988,False,False,slither-wing,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/988.png,"['bug', 'fighting']"
+0.0,Trumbeak,generation-vii,732,False,False,trumbeak,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/732.png,"['normal', 'flying']"
