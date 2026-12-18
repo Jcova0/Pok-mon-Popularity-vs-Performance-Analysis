@@ -1,0 +1,13 @@
+,#,Name,Primary Type,Secondary Type,Total,HP,Attack,Defense,Sp.Atk,Sp.Def,Speed,Variant
+0,386,Deoxys,Psychic,,600,50,150,50,150,50,150,Normal Forme
+1,386,Deoxys,Psychic,,600,50,180,20,180,20,150,Attack Forme
+2,386,Deoxys,Psychic,,600,50,70,160,70,160,90,Defense Forme
+3,386,Deoxys,Psychic,,600,50,95,90,95,90,180,Speed Forme
+4,492,Shaymin,Grass,,600,100,100,100,100,100,100,Land Forme
+5,492,Shaymin,Grass,Flying,600,100,103,75,120,75,127,Sky Forme
+6,875,Eiscue,Ice,,470,75,80,110,65,90,50,Ice Face
+7,875,Eiscue,Ice,,470,75,80,70,65,50,130,Noice Face
+8,902,Basculegion,Water,Ghost,530,120,112,65,80,75,78,Male
+9,902,Basculegion,Water,Ghost,530,120,92,65,100,75,78,Female
+10,999,Gimmighoul,Ghost,,300,45,30,70,75,70,10,Chest Form
+11,999,Gimmighoul,Ghost,,300,45,30,25,75,45,80,Roaming Form
